@@ -11,6 +11,11 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+ ('لقطة من نظام مركز القرآن ببيانات تجريبية', 'Screenshot of the Quran center system with sample data'),
+ ('تصميم مبدئي لتطبيق روضة المتون بنصوص تجريبية', 'Concept design for the Rawdat Al-Mutoon app with placeholder text'),
+ ('صفحة Swagger لواجهة REST الخاصة بمنصة المدرسة الغمارية', 'Swagger page of the Algommaryya School platform REST API'),
+ ('توثيق واجهة REST للمنصة (OpenAPI 3.0): قراءة عامة وكتابة للإدارة فقط.', 'REST API documentation for the platform (OpenAPI 3.0): public read, admin-only write.'),
+ ('توثيق واجهة المنصة', 'Platform API documentation'),
  # titles and meta
  (f'الرئيسية | {N} · Motasem Al-Mobayyed', 'Home | Motasem Al-Mobayyed'),
  (f'المشاريع | {N} · Motasem Al-Mobayyed', 'Projects | Motasem Al-Mobayyed'),
