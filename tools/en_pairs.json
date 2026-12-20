@@ -1,0 +1,946 @@
+[
+[
+"6 أشهر مكثفة في Python وDjango وواجهات REST والمصادقة وقواعد البيانات",
+"Six intensive months in Python, Django, REST APIs, authentication and databases"
+],
+[
+"7/2026 – الآن",
+"7/2026 – present"
+],
+[
+"Backend والذكاء الاصطناعي",
+"Backend and AI"
+],
+[
+"Coursera · جامعة ميشيغان",
+"Coursera · University of Michigan"
+],
+[
+"DevOps والمراقبة",
+"DevOps and monitoring"
+],
+[
+"Docker وGunicorn وNginx",
+"Docker, Gunicorn and Nginx"
+],
+[
+"Docker وNginx وCloudflare مع مراقبة وأدلة تشغيل",
+"Docker, Nginx and Cloudflare with monitoring and runbooks"
+],
+[
+"Flow يعمل عبر Meta Cloud API",
+"A Flow running on the Meta Cloud API"
+],
+[
+"REST آمنة وموثّقة بـ Django و DRF مع Swagger وPostman",
+"Secure, documented REST APIs with Django and DRF, Swagger and Postman"
+],
+[
+"RTL العربية",
+"Arabic RTL"
+],
+[
+"SaaS للبحث اللحظي عن الأدوية في الصيدليات",
+"SaaS for real-time medicine search across pharmacies"
+],
+[
+"SaaS للبحث اللحظي عن الأدوية: تعرّف ذكي على الدواء، إرسال مرتّب عبر واتساب، ومراقبة بـ OpenTelemetry.",
+"SaaS for real-time medicine search: smart medicine recognition, ordered dispatch over WhatsApp, and OpenTelemetry monitoring."
+],
+[
+"Selenium للمواقع الديناميكية وBeautifulSoup للثابتة",
+"Selenium for dynamic sites and BeautifulSoup for static ones"
+],
+[
+"© معتصم المبيّض",
+"© Motasem Al-Mobayyed"
+],
+[
+"أبرمج وأختبر وأجهّز التوثيق.",
+"I code, test and prepare the documentation."
+],
+[
+"أبسط تصميم آمن أولاً، ثم البناء والنشر والمراقبة. واجهات REST، تطبيقات أندرويد تعمل دون إنترنت، وذكاء اصطناعي بموافقة بشرية قبل أي نشر.",
+"Simple, secure design first, then build, deploy and monitor. REST APIs, offline Android apps, and AI with human approval before anything goes live."
+],
+[
+"أتمتة",
+"Automation"
+],
+[
+"أتمتة وجمع بيانات",
+"Automation and data collection"
+],
+[
+"أخبرني بمشروعك وأعطيك خطة وسعراً واضحين.",
+"Tell me about your project and I'll give you a clear plan and price."
+],
+[
+"أخبرني ما تحتاجه وأعطيك خطة وسعراً واضحين.",
+"Tell me what you need and I'll give you a clear plan and price."
+],
+[
+"أذكار وأوراد مع عدّاد، أوقات صلاة دون إنترنت، ومحتوى يُحدَّث دون إصدار جديد.",
+"Daily azkar and awrad with a counter, offline prayer times, and content that updates without a new release."
+],
+[
+"أرد عادةً خلال يوم عمل. التقييم 5.0 على خمسات (7 تقييمات).",
+"I usually reply within one working day. Rated 5.0 on Khamsat (7 reviews)."
+],
+[
+"أرسل لك الجداول والنقاط والسعر قبل البدء.",
+"I send you the tables, endpoints and price before starting."
+],
+[
+"أرقام الأداء قِيست على بيانات مولَّدة وليست بيانات عميل.",
+"Performance figures were measured on generated data, not client data."
+],
+[
+"أسئلة قبل أن تبدأ",
+"Questions before you start"
+],
+[
+"أصمّم الأنظمة الخلفية الموثوقة، وأنشرها وأراقبها",
+"I design reliable backend systems, then deploy and monitor them"
+],
+[
+"أعجبك أسلوب العمل؟",
+"Like how I work?"
+],
+[
+"أعمالي على المنصات",
+"My work on the platforms"
+],
+[
+"أمان الرفع",
+"Upload security"
+],
+[
+"أندرويد",
+"Android"
+],
+[
+"ابدأ مشروعاً",
+"Start a project"
+],
+[
+"استخراج أكثر من 100,000 سجل من واجهات عامة بمعالجة متعددة قلّصت الزمن أكثر من 60%.",
+"Extracted 100,000+ records from public APIs; multiprocessing cut the time by more than 60%."
+],
+[
+"استخراج بيانات المواقع",
+"Website data extraction"
+],
+[
+"استعلامات الصفحة الرئيسية بعد التخزين المؤقت",
+"Homepage queries after caching"
+],
+[
+"استقبال البيانات بـ Webhook ومنع تكرارها",
+"Receive data via Webhook, with duplicate prevention"
+],
+[
+"اسمك",
+"Your name"
+],
+[
+"اشرح لي ما تحتاجه وأخبرك إن كنت مناسباً له.",
+"Tell me what you need and I'll tell you if I'm a good fit."
+],
+[
+"اشرح لي ما تحتاجه وأخبرك إن كنت مناسباً له. أرد عادةً خلال يوم عمل.",
+"Tell me what you need and I'll tell you if I'm a good fit. I usually reply within one working day."
+],
+[
+"اقتراحات الوكلاء لا تُنشر قبل موافقة المدير",
+"Agent suggestions are not published before admin approval"
+],
+[
+"اكتب طلبك",
+"Write your request"
+],
+[
+"الأمان وAPI",
+"Security and API"
+],
+[
+"الإنجليزية: لغة عمل جيدة",
+"English: good working language"
+],
+[
+"البريد",
+"Email"
+],
+[
+"التخزين المؤقت وإبطاله",
+"Caching and invalidation"
+],
+[
+"التزامن والأقفال",
+"Concurrency and locks"
+],
+[
+"التعليم",
+"Education"
+],
+[
+"الخبرات",
+"Experience"
+],
+[
+"الخبرات والشهادات",
+"Experience and certificates"
+],
+[
+"الخدمات",
+"Services"
+],
+[
+"الخدمات والأسعار",
+"All services"
+],
+[
+"الخدمة",
+"Service"
+],
+[
+"الشهادات",
+"Certificates"
+],
+[
+"العربية: لغة أم",
+"Arabic: native"
+],
+[
+"الفهرسة",
+"Indexing"
+],
+[
+"الكل",
+"All"
+],
+[
+"الكود على GitHub",
+"Code on GitHub"
+],
+[
+"اللغات",
+"Languages"
+],
+[
+"المبيّض",
+"Al-Mobayyed"
+],
+[
+"المركز الاستشاري الفلسطيني MAF",
+"MAF Palestinian Consultative Center"
+],
+[
+"المشاريع",
+"Projects"
+],
+[
+"المشروع مع كود المصدر وشرح التشغيل خطوة بخطوة.",
+"The project with source code and step-by-step run instructions."
+],
+[
+"المهارات",
+"Skills"
+],
+[
+"الموعد المطلوب (اختياري)",
+"Deadline (optional)"
+],
+[
+"الموقع الحي",
+"Live site"
+],
+[
+"بعد أن تصف طلبك أرسل لك النطاق والسعر والمدة، ولا أبدأ قبل موافقتك.",
+"After you describe your request I send you the scope, price and timeline, and I don't start before you agree."
+],
+[
+"بكالوريوس هندسة البرمجيات",
+"B.Sc. in Software Engineering"
+],
+[
+"بناء APK",
+"APK build"
+],
+[
+"بناء واختبار",
+"Build and test"
+],
+[
+"بوت بقائمة أزرار يربط محادثة تيليجرام بنظامك أو قاعدة بياناتك.",
+"A bot with a button menu that connects a Telegram chat to your system or database."
+],
+[
+"بوت تيليجرام بأزرار",
+"Telegram bot with buttons"
+],
+[
+"تجهّز لك رسالة جاهزة في بريدك. لا يُرسَل شيء حتى تضغط «إرسال» هناك.",
+"Prepares a ready message in your email. Nothing is sent until you press Send there."
+],
+[
+"تحديث داخلي",
+"In-app update"
+],
+[
+"تحسين الاستعلامات",
+"Query optimization"
+],
+[
+"تحميل السيرة (PDF)",
+"Download CV (PDF)"
+],
+[
+"تخبرني ما تريد وما البيانات ومن المستخدمون.",
+"You tell me what you want, what the data is and who the users are."
+],
+[
+"تخزين SQLite يعمل دون اتصال",
+"SQLite storage that works offline"
+],
+[
+"تخزين مؤقت خفّض استعلامات الصفحة الرئيسية من 11 إلى 0 (على بيانات مولَّدة)",
+"Caching cut homepage queries from 11 to 0 (on generated data)"
+],
+[
+"تخزين مؤقت في Redis يخفض استعلامات الصفحة الرئيسية من 11 إلى 0",
+"Redis caching cuts homepage queries from 11 to 0"
+],
+[
+"تدريب تطوير Backend",
+"Backend development training"
+],
+[
+"تدفقات غير متزامنة بـ Celery وRedis، وأنظمة لحظية بـ WebSockets وواتساب",
+"Asynchronous flows with Celery and Redis, and real-time systems with WebSockets and WhatsApp"
+],
+[
+"تستلم المشروع مع شرح التشغيل خطوة بخطوة.",
+"You receive the project with step-by-step run instructions."
+],
+[
+"تسع خدمات بنطاق واضح وما ستستلمه في كل واحدة. السعر والمدة يُحدَّدان بحسب نطاق طلبك قبل البدء. تقييمي على خمسات 5.0 من 7 تقييمات.",
+"Nine services with a clear scope and what you receive in each. Price and timeline are set from the scope of your request before we start. Rated 5.0 on Khamsat from 7 reviews."
+],
+[
+"تسليم وشرح",
+"Delivery and walkthrough"
+],
+[
+"تصميم أنظمة خلفية بمعمارية نظيفة وعقود API صارمة",
+"Designing backend systems with clean architecture and strict API contracts"
+],
+[
+"تصميم الأنظمة",
+"System design"
+],
+[
+"تصميم البحث",
+"Search design"
+],
+[
+"تصميم وموافقة",
+"Design and approval"
+],
+[
+"تطبيق Flutter للمتون العلمية يعمل دون إنترنت، مع تحديث نصوص موقّع بـ Ed25519. يُعرض بالصور وعرض مسجّل فقط.",
+"A Flutter app for scholarly texts that works offline, with text updates signed with Ed25519. Shown through screenshots and a recorded demo only."
+],
+[
+"تطبيق أندرويد",
+"Android app"
+],
+[
+"تطبيق أندرويد يعمل دون إنترنت",
+"Android app that works offline"
+],
+[
+"تطبيق الأذكار",
+"Azkar app"
+],
+[
+"تطبيق يعمل دون إنترنت للمعلمين والإدارة وأولياء الأمور، مع مزامنة SQLite إلى PostgreSQL وتحديث تلقائي للتطبيق.",
+"An offline app for teachers, administration and parents, with SQLite-to-PostgreSQL sync and automatic app updates."
+],
+[
+"تطبيقا أندرويد بـ Flet: مركز قرآن يعمل دون إنترنت، وتطبيق أذكار",
+"Two Android apps built with Flet: a Quran center app that works offline, and an azkar app"
+],
+[
+"تطبيقات أندرويد",
+"Android apps"
+],
+[
+"تطبيقات الجوال",
+"Mobile apps"
+],
+[
+"تطوع",
+"Volunteer"
+],
+[
+"تعمل دون إنترنت بدعم العربية واتجاه RTL، بـ Flet أو Flutter",
+"Work offline with Arabic and RTL support, built with Flet or Flutter"
+],
+[
+"تكامل مع نماذج OpenAI أو Anthropic",
+"Integration with OpenAI or Anthropic models"
+],
+[
+"تكامل نماذج لغوية وخوادم MCP، مع موافقة بشرية قبل النشر",
+"Language-model integration and MCP servers, with human approval before publishing"
+],
+[
+"تواصل",
+"Contact"
+],
+[
+"تواصل معي",
+"Contact me"
+],
+[
+"توثيق Swagger تفاعلي وملف Postman",
+"Interactive Swagger docs and a Postman collection"
+],
+[
+"جامعة الأزهر، غزة · المعدل 85%+",
+"Al-Azhar University, Gaza · GPA 85%+"
+],
+[
+"جاهز للبدء؟",
+"Ready to start?"
+],
+[
+"جهّز الرسالة",
+"Prepare the message"
+],
+[
+"حتى أربع شاشات بعربية من اليمين لليسار",
+"Up to four screens, with Arabic right-to-left layout"
+],
+[
+"حسابات وأدوار وصلاحيات",
+"Accounts, roles and permissions"
+],
+[
+"حيّ",
+"Live"
+],
+[
+"خدمة أخرى",
+"Other service"
+],
+[
+"خمسات",
+"Khamsat"
+],
+[
+"دراسة الحالة",
+"Case study"
+],
+[
+"دقيقة واحدة: من أنا، وكيف أعمل، وماذا أسلّمك.",
+"One minute: who I am, how I work, and what I deliver."
+],
+[
+"ذكاء اصطناعي في عملك",
+"AI in your business"
+],
+[
+"ذكاء اصطناعي وخوادم MCP",
+"AI and MCP servers"
+],
+[
+"راسلني بالبريد",
+"Email me"
+],
+[
+"ربط بقاعدة بيانات أو API",
+"Connection to a database or API"
+],
+[
+"ردود واضحة عند الخطأ وكود مع شرح",
+"Clear replies on errors, plus code with a walkthrough"
+],
+[
+"رفع مباشر قابل للاستئناف إلى S3",
+"Resumable direct upload to S3"
+],
+[
+"رفع مباشر قابل للاستئناف حتى 2 GB برموز قصيرة العمر",
+"Resumable direct upload up to 2 GB with short-lived tokens"
+],
+[
+"روضة المتون",
+"Rawdat Al-Mutoon"
+],
+[
+"ريبو السيرة",
+"CV repo"
+],
+[
+"زمن الاستجابة بالميلي ثانية",
+"Response time in milliseconds"
+],
+[
+"زيارة الموقع",
+"Visit site"
+],
+[
+"سجل مستخرج في قاعدة بيانات منظّمة",
+"records extracted into a structured database"
+],
+[
+"سكربت Python يجمع البيانات العامة من موقع ويسلّمها جاهزة للاستخدام.",
+"A Python script that collects public data from a website and delivers it ready to use."
+],
+[
+"سير حسب الدور",
+"CVs by role"
+],
+[
+"شاهد المشاريع",
+"View projects"
+],
+[
+"شاهد مشروعاً ←",
+"See a project →"
+],
+[
+"شرح تشغيل قصير",
+"Short run instructions"
+],
+[
+"شرح مكتوب للنشر والتحديث",
+"Written guide for deploying and updating"
+],
+[
+"شهادة HTTPS والمفاتيح السرية خارج الكود",
+"HTTPS certificate, with secret keys kept out of the code"
+],
+[
+"صفحات بتصميم متجاوب واتجاه RTL",
+"Responsive pages with RTL layout"
+],
+[
+"صفحة Swagger",
+"Swagger page"
+],
+[
+"صور المشروع",
+"Project images"
+],
+[
+"صور من التطبيق",
+"App screenshots"
+],
+[
+"صور وفيديو العرض",
+"Images and demo video"
+],
+[
+"صورة أو مخطط",
+"Image or diagram"
+],
+[
+"صورة المشروع",
+"Project image"
+],
+[
+"صورتك الشخصية",
+"Your photo"
+],
+[
+"عمل حر وتعاقدات",
+"Freelance and contract work"
+],
+[
+"عمل لعميل",
+"Client work"
+],
+[
+"عمليات إنشاء وعرض وتعديل وحذف مع تحقق من المدخلات",
+"Create, read, update and delete operations with input validation"
+],
+[
+"عندك مشروع؟ لنتحدث",
+"Got a project? Let's talk"
+],
+[
+"غزة، فلسطين · عن بُعد · متاح للعمل الحر والدوام الكامل",
+"Gaza, Palestine · Remote · Available for freelance and full-time work"
+],
+[
+"فيديو البرومو (يُضاف رابط يوتيوب أو ملف MP4)",
+"Promo video (add a YouTube link or MP4 file)"
+],
+[
+"فيديو تعريفي",
+"Intro video"
+],
+[
+"قائمة إجراءات بعربية أو إنجليزية",
+"Action menu in Arabic or English"
+],
+[
+"قاعدة بيانات مصممة حسب عملك",
+"A database designed around your business"
+],
+[
+"قنوات مباشرة",
+"Direct channels"
+],
+[
+"قواعد البيانات",
+"Databases"
+],
+[
+"قيد التطوير",
+"In development"
+],
+[
+"كل الخدمات ←",
+"All services →"
+],
+[
+"كل المشاريع ←",
+"All projects →"
+],
+[
+"كل مشروع بصوره ودور واضح لي فيه، مع رابط الموقع الحي أو الكود حيث يكون عاماً. مشاريع العملاء تُعرض على مستوى المعمارية فقط.",
+"Each project with its images and my clear role, plus a link to the live site or the code where public. Client projects are shown at architecture level only."
+],
+[
+"كود المصدر وشرح البناء",
+"Source code and build instructions"
+],
+[
+"كود المصدر وشرح التشغيل",
+"Source code and run instructions"
+],
+[
+"كود خاص",
+"Private code"
+],
+[
+"كود عام",
+"Public code"
+],
+[
+"كود نظيف مع README للتشغيل",
+"Clean code with a README for running it"
+],
+[
+"كيف نعمل معاً",
+"How we work together"
+],
+[
+"لا تجد خدمتك هنا؟",
+"Can't find your service here?"
+],
+[
+"لا ترسلها في الرسائل. نتفق على وصول مؤقت وآمن عند الحاجة.",
+"Don't send them in messages. We agree on temporary, secure access when needed."
+],
+[
+"لا. يمكنك الطلب مباشرة، وأسألك عن التفاصيل بعد ذلك. والمراسلة قبل الطلب اختيارية.",
+"No. You can order directly, and I ask for the details afterwards. Messaging before ordering is optional."
+],
+[
+"لقطات الشاشة (17 لقطة جاهزة)",
+"Screenshots (17 ready)"
+],
+[
+"لقطة لوحة التحكم",
+"Dashboard screenshot"
+],
+[
+"لوحة تحكم Django للنصوص والصور والمقالات",
+"Django admin for text, images and articles"
+],
+[
+"لوحة تحكم وواجهة REST API",
+"Admin panel and a REST API"
+],
+[
+"ما الهدف؟ من يستخدمه؟ ما البيانات أو الشاشات المطلوبة؟",
+"What is the goal? Who uses it? What data or screens are needed?"
+],
+[
+"ما ستستلمه",
+"What you receive"
+],
+[
+"ماذا أبني لك",
+"What I build for you"
+],
+[
+"ماذا أستلم في النهاية؟",
+"What do I receive at the end?"
+],
+[
+"متى أعرف السعر والمدة؟",
+"When do I learn the price and timeline?"
+],
+[
+"محتوى بعيد وأوقات صلاة دون إنترنت · الكود عام",
+"Remote content and offline prayer times · Public code"
+],
+[
+"مخزون الأدوية والطلبات والمستخدمون والإشعارات، بصلاحيات للمدير والصيدلية وإشعارات WebSocket.",
+"Medicine stock, orders, users and notifications, with permissions for the admin and the pharmacy, and WebSocket notifications."
+],
+[
+"مدرسة الغمارية لإحياء العلوم",
+"Algommaryya School to Revive Science"
+],
+[
+"مراقبة بـ OpenTelemetry وPrometheus وGrafana وLoki",
+"Monitoring with OpenTelemetry, Prometheus, Grafana and Loki"
+],
+[
+"مزامنة SQLite مع PostgreSQL دون اتصال",
+"Offline SQLite-to-PostgreSQL sync"
+],
+[
+"مزامنة دون اتصال",
+"Offline sync"
+],
+[
+"مستقل",
+"Mostaql"
+],
+[
+"مشاريع أخرى",
+"Other projects"
+],
+[
+"مشاريع جمع البيانات",
+"Data collection projects"
+],
+[
+"مشروع مميّز",
+"Featured project"
+],
+[
+"مصمّم أنظمة · مهندس Backend · Python و Django",
+"System designer · Backend engineer · Python and Django"
+],
+[
+"مصمّم أنظمة ومهندس Backend بـ Python و Django. أعتمد المقايضات الصريحة في التخزين المؤقت والتزامن والبحث والأمان، وأسلّم واجهات REST وتدفقات ذكاء اصطناعي إلى الإنتاج.",
+"I'm a system designer and backend engineer working in Python and Django. I make explicit trade-offs in caching, concurrency, search and security, and deliver REST APIs and AI workflows to production."
+],
+[
+"مطوّر Backend وتطبيقات (تطوع)",
+"Backend and app developer (volunteer)"
+],
+[
+"مطوّر وحيد",
+"Sole developer"
+],
+[
+"مطوّر وحيد لمنصة مدرسية عربية، من النموذج الأولي إلى نشر حي",
+"Sole developer of an Arabic school platform, from prototype to live deployment"
+],
+[
+"معالجة واضحة لفشل الطلبات",
+"Clear handling of failed requests"
+],
+[
+"معتصم",
+"Motasem"
+],
+[
+"معتصم المبيّض",
+"Motasem Al-Mobayyed"
+],
+[
+"معرض صور: لوحة التحكم، البحث، الرفع",
+"Image gallery: dashboard, search, upload"
+],
+[
+"ملف APK جاهز بواجهة عربية وتخزين محلي على الهاتف.",
+"A ready-to-install APK with an Arabic interface and local storage on the phone."
+],
+[
+"منشورات ودردشة لحظية وإشعارات، بمصادقة JWT وOAuth وتخزين مؤقت بـ Redis ومهام Celery.",
+"Posts, real-time chat and notifications, with JWT and OAuth authentication, Redis caching and Celery tasks."
+],
+[
+"منصة المدرسة الغمارية",
+"Algommaryya School Platform"
+],
+[
+"منصة حيّة",
+"Live platform"
+],
+[
+"منصة دواك",
+"Dawak Platform"
+],
+[
+"منصة مدرسية عربية (RTL) صمّمتها وبنيتها ونشرتها وحدي (عمل تطوعي): موقع عام، لوحة إدارة، واجهة REST، وخادم MCP لوكلاء الذكاء الاصطناعي.",
+"An Arabic (RTL) school platform I designed, built and deployed on my own (volunteer work): a public site, admin panel, REST API, and an MCP server for AI agents."
+],
+[
+"مهام غير متزامنة بـ Celery وRedis",
+"Asynchronous tasks with Celery and Redis"
+],
+[
+"مهندس Backend ومنصات رئيسي",
+"Lead backend and platform engineer"
+],
+[
+"مواقع حيّة",
+"Live sites"
+],
+[
+"موقع بلوحة تحكم عربية",
+"Website with an Arabic admin panel"
+],
+[
+"موقع حي",
+"Live site"
+],
+[
+"موقع عربي (RTL) بإدارة محتوى وواجهة REST وخادم MCP. نُشر عبر Docker وNginx وCloudflare وCoolify.",
+"An Arabic (RTL) site with content management, a REST API and an MCP server. Deployed with Docker, Nginx, Cloudflare and Coolify."
+],
+[
+"موقع متجاوب تدير محتواه بنفسك دون كتابة كود.",
+"A responsive site whose content you manage yourself, without writing code."
+],
+[
+"ميزة ذكاء اصطناعي داخل نظامك، أو خادم MCP يتيح للوكلاء استخدام أدوات الـ API لديك.",
+"An AI feature inside your system, or an MCP server that lets agents use your API's tools."
+],
+[
+"ناقش طلبك",
+"Discuss your request"
+],
+[
+"نتائج بصيغة Excel أو CSV أو SQLite بلا تكرار",
+"Results as Excel, CSV or SQLite, without duplicates"
+],
+[
+"نشر مشروع Django بـ HTTPS",
+"Deploy a Django project with HTTPS"
+],
+[
+"نشر مشروعك على سيرفرك ودومينك بإعداد آمن وشرح للصيانة.",
+"Deploying your project to your server and domain with a secure setup and a maintenance guide."
+],
+[
+"نشر ومراقبة",
+"Deployment and monitoring"
+],
+[
+"نظام إدارة أعمال بصلاحيات",
+"Business management system with roles"
+],
+[
+"نظام إدارة صيدلية",
+"Pharmacy management system"
+],
+[
+"نظام حضور وتقييم مركز القرآن",
+"Quran center attendance and evaluation system"
+],
+[
+"نظام مركز تحفيظ القرآن",
+"Quran memorization center system"
+],
+[
+"نظام ويب لإدارة الطلبات أو المخزون أو العملاء بدل الورق وجداول Excel.",
+"A web system to manage orders, inventory or clients instead of paper and Excel sheets."
+],
+[
+"نقاط API منظمة وموثّقة لتطبيق جوال أو موقع ينتظر خلفية.",
+"Organized, documented API endpoints for a mobile app or a site waiting for a backend."
+],
+[
+"نماذج واتساب Flows",
+"WhatsApp Flows forms"
+],
+[
+"نموذج تواصل ومبادئ SEO",
+"Contact form and SEO basics"
+],
+[
+"نموذج داخل واتساب يصل طلبه أو حجزه إلى نظامك عبر الواجهة الرسمية من Meta.",
+"A form inside WhatsApp whose order or booking reaches your system through Meta's official API."
+],
+[
+"هل أرسل لك كلمات المرور؟",
+"Do I send you passwords?"
+],
+[
+"هل يجب أن أراسلك قبل الطلب؟",
+"Do I have to message you before ordering?"
+],
+[
+"واتساب",
+"WhatsApp"
+],
+[
+"واجهات REST",
+"REST APIs"
+],
+[
+"واجهات REST بـ Django وDRF",
+"REST APIs with Django and DRF"
+],
+[
+"واجهات REST بـ Django وDRF مع JWT وOAuth وRBAC وتشفير البيانات الشخصية",
+"REST APIs with Django and DRF, with JWT, OAuth, RBAC and encryption of personal data"
+],
+[
+"واجهات برمجية",
+"APIs"
+],
+[
+"واجهة REST",
+"REST API"
+],
+[
+"واجهة REST بـ Django وDRF",
+"REST API with Django and DRF"
+],
+[
+"واجهة منصة التواصل الاجتماعي",
+"Social media platform API"
+],
+[
+"وصف المشروع",
+"Project description"
+],
+[
+"وصف مختصر",
+"A short description"
+],
+[
+"كل الخدمات",
+"All services"
+],
+[
+"لقطات الشاشة (تُضاف قريباً)",
+"Screenshots (coming soon)"
+],
+[
+"مشروع جامعي",
+"University project"
+],
+[
+"تطبيق ملاحظات بـ Flutter",
+"Flutter notes app"
+],
+[
+"تطبيق ملاحظات يعمل دون إنترنت من مقرر Flutter الجامعي (2022): عنوان ومحتوى ولون لكل ملاحظة، مع تخزين محلي بـ SQLite.",
+"An offline notes app from the university Flutter course (2022): each note has a title, content and colour, with local SQLite storage."
+]
+]

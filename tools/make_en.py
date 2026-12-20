@@ -1,0 +1,100 @@
+"""Build the English edition (en/) from the Arabic pages.
+
+Run from the repo root:  python3 tools/make_en.py
+Arabic is the source. tools/en_pairs.json holds (Arabic, English) string pairs, replaced longest
+first; the script then flips direction, fonts and paths, and prints any Arabic left over.
+"""
+import json, re, os, glob
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = 'https://motasem20007204978.github.io'
+PAGES = ['index', 'projects', 'services', 'about', 'contact']
+N = 'معتصم المبيّض'
+EXTRA = [
+ # titles and meta
+ (f'الرئيسية | {N} · Motasem Al-Mobayyed', 'Home | Motasem Al-Mobayyed'),
+ (f'المشاريع | {N} · Motasem Al-Mobayyed', 'Projects | Motasem Al-Mobayyed'),
+ (f'الخدمات | {N} · Motasem Al-Mobayyed', 'Services | Motasem Al-Mobayyed'),
+ (f'الخبرات والشهادات | {N} · Motasem Al-Mobayyed', 'Experience and certificates | Motasem Al-Mobayyed'),
+ (f'تواصل | {N}', 'Contact | Motasem Al-Mobayyed'),
+ ('الرئيسية | Motasem Al-Mobayyed', 'Home | Motasem Al-Mobayyed'),
+ ('المشاريع | Motasem Al-Mobayyed', 'Projects | Motasem Al-Mobayyed'),
+ ('الخدمات | Motasem Al-Mobayyed', 'Services | Motasem Al-Mobayyed'),
+ ('الخبرات والشهادات | Motasem Al-Mobayyed', 'Experience and certificates | Motasem Al-Mobayyed'),
+ (f'خبرات {N} وتعليمه وشهاداته ومهاراته.', 'Experience, education, certificates and skills of Motasem Al-Mobayyed.'),
+ ('خدمات Backend وواجهات REST وتطبيقات أندرويد وتكامل الذكاء الاصطناعي والنشر والمراقبة.', 'Backend, REST API, Android app, AI integration, deployment and monitoring services.'),
+ (f'مشاريع {N}: منصات حيّة وتطبيقات أندرويد وواجهات REST مع الصور والروابط.', 'Projects by Motasem Al-Mobayyed: live platforms, Android apps and REST APIs, with screenshots and links.'),
+ ('مصمّم أنظمة ومهندس Backend بـ Python و Django: واجهات REST، تطبيقات أندرويد تعمل دون إنترنت، وذكاء اصطناعي بموافقة بشرية.', 'Systems designer and backend engineer in Python and Django: REST APIs, offline Android apps, and AI with human approval.'),
+ # alt text
+ ('لقطة من تطبيق الأذكار', 'Screenshot of the Azkar app'),
+ ('لوحة تحكم منصة المدرسة الغمارية', 'Admin dashboard of the Al-Ghumari school platform'),
+ ('معتصم المبيّض، مهندس برمجيات', 'Motasem Al-Mobayyed, software engineer'),
+ ('شاشة قائمة الملاحظات (ملاحظات تجريبية)', 'Notes list screen (sample notes)'),
+ ('شاشة تحرير ملاحظة (ملاحظات تجريبية)', 'Edit note screen (sample notes)'),
+ ('اللقطات بملاحظات تجريبية.', 'Screenshots use sample notes.'),
+ # contact form (mailto text)
+ ('السلام عليكم،', 'Hello,'),
+ ('الموعد المطلوب', 'Preferred timing'),
+ ('"طلب: "', '"Request: "'),
+]
+
+def load_pairs():
+    p = json.load(open(os.path.join(ROOT, 'tools', 'en_pairs.json'), encoding='utf-8'))
+    p = [tuple(x) for x in p] + EXTRA
+    return sorted(p, key=lambda x: -len(x[0]))
+
+CTA = re.compile(r'(<a class="btn" href="[^"]*" style="background:#3ddc97;color:#06261a;padding:8px 20px">[^<]*</a>)')
+SW = ('<div style="display:flex;gap:16px;align-items:center"><a href="@@LINK@@" hreflang="@@HL@@" '
+      'style="color:#9db0a5;font-size:14px;border:1px solid #2a4538;border-radius:999px;padding:4px 12px">@@LBL@@</a>\\1</div>')
+
+def alt_links(page):
+    ar = f'{SITE}/' if page == 'index' else f'{SITE}/{page}.html'
+    en = f'{SITE}/en/' if page == 'index' else f'{SITE}/en/{page}.html'
+    return ar, en
+
+def head_links(page, canonical):
+    ar, en = alt_links(page)
+    return (f'<link rel="canonical" href="{canonical}">\n'
+            f'<link rel="alternate" hreflang="ar" href="{ar}">\n'
+            f'<link rel="alternate" hreflang="en" href="{en}">\n'
+            f'<link rel="alternate" hreflang="x-default" href="{ar}">\n')
+
+def main():
+    pairs = load_pairs()
+    os.makedirs(os.path.join(ROOT, 'en'), exist_ok=True)
+    for n in PAGES:
+        path = os.path.join(ROOT, f'{n}.html')
+        s = open(path, encoding='utf-8').read()
+        # strip a previous switch / head links so the script can be re-run
+        s = re.sub(r'<div style="display:flex;gap:16px;align-items:center"><a href="[^"]*" hreflang="[^"]*"[^>]*>[^<]*</a>(<a class="btn"[^>]*>[^<]*</a>)</div>', r'\1', s)
+        s = re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>\n', '', s)
+        assert CTA.search(s), n
+        base = CTA.sub(SW, s, count=1)
+        ar_page = base.replace('@@LINK@@', f'en/{n}.html').replace('@@HL@@', 'en').replace('@@LBL@@', 'EN')
+        ar_page = ar_page.replace('<meta property="og:type"', head_links(n, alt_links(n)[0]) + '<meta property="og:type"', 1)
+        open(path, 'w', encoding='utf-8').write(ar_page)
+
+        t = base
+        for a, e in pairs:
+            t = t.replace(a, e)
+        t = t.replace('@@LINK@@', f'../{n}.html').replace('@@HL@@', 'ar').replace('@@LBL@@', 'العربية')
+        t = t.replace('lang="ar" dir="rtl"', 'lang="en" dir="ltr"')
+        t = t.replace('IBM+Plex+Sans+Arabic', 'IBM+Plex+Sans').replace('"IBM Plex Sans Arabic"', '"IBM Plex Sans"')
+        t = t.replace('padding:0 18px 0 0', 'padding:0 0 0 18px').replace('margin:0 0 6px 6px', 'margin:0 6px 6px 0')
+        t = t.replace('src="assets/', 'src="../assets/')
+        t = t.replace(f'content="{SITE}/', f'content="{SITE}/en/').replace(f'content="{SITE}/en/en/', f'content="{SITE}/en/')
+        t = t.replace('<meta property="og:locale"', '<meta property="og:locale"')
+        t = re.sub(r'<link rel="canonical"[^>]*>\n', '', t)
+        t = re.sub(r'<link rel="alternate"[^>]*>\n', '', t)
+        t = t.replace('<meta property="og:type"', head_links(n, alt_links(n)[1]) + '<meta property="og:type"', 1)
+        t = re.sub(r'(\d+) ← (\d+)', r'\1 → \2', t)
+        t = t.replace('justify-content:space-between;align-items:center;gap:8px;padding-top:12px;border-top', 'justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 12px;padding-top:12px;border-top')
+        t = t.replace('</style>', '.btn{white-space:nowrap}\n</style>', 1)
+        t = t.replace(' ←<', ' →<')
+        t = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + alt_links(n)[1] + m.group(2), t)
+        left = sorted(set(re.findall(r'[\u0600-\u06FF]+', t)))
+        open(os.path.join(ROOT, 'en', f'{n}.html'), 'w', encoding='utf-8').write(t)
+        print(n, 'Arabic words left in EN:', left)
+
+if __name__ == '__main__':
+    main()

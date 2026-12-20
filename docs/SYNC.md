@@ -29,3 +29,7 @@ One fact, one source, then copy outward. Never edit a platform first.
 - Show a number or claim only if you can prove it. Draft prices are marked draft until published.
 - Client work (Dawak) appears with architecture only, unless the client agrees.
 - Service drafts are kept out of this public repo until they are published.
+
+## English edition
+
+The Arabic pages are the source. After ANY change to an Arabic page, run `python3 tools/make_en.py` and commit the regenerated `en/` folder. New Arabic text needs a pair in `EXTRA` inside `tools/make_en.py` (the script prints any Arabic left over in the English output).
