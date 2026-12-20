@@ -1,0 +1,31 @@
+# Keeping everything in sync
+
+One fact, one source, then copy outward. Never edit a platform first.
+
+| Order | Place | What lives there |
+|---|---|---|
+| 1 | Project repo README | what the project does, screenshots in `docs/` |
+| 2 | CV repo (`Motasem20007204978/CV`) | YAML source, then the PDFs built from it |
+| 3 | This site | `projects.html`, `services.html`, `about.html`, images in `assets/img/` |
+| 4 | Profile README (`Motasem20007204978/Motasem20007204978`) | headline and links to the site |
+| 5 | Platforms | Khamsat, Mostaql, Forlanso, LinkedIn, X |
+
+## New project
+
+- [ ] README with screenshots in the repo
+- [ ] Add it to the CV YAML and rebuild the PDFs
+- [ ] Add a card to `projects.html` and to the home page if it is a highlight
+- [ ] Add it to the profile README if it is pinned
+- [ ] Update the platform profiles that list projects
+
+## New service or price change
+
+- [ ] Edit the draft in the Project notes (`khamsat/`), not on Khamsat first
+- [ ] Update the card in `services.html`
+- [ ] Publish or edit on Khamsat, then copy the same price and days to Mostaql and Forlanso
+
+## Rules
+
+- Show a number or claim only if you can prove it. Draft prices are marked draft until published.
+- Client work (Dawak) appears with architecture only, unless the client agrees.
+- Service drafts are kept out of this public repo until they are published.
