@@ -32,6 +32,15 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #3ddc97;outline-offset:3px}
 @media(max-width:900px){div[style*="repeat(4,"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}div[style*="repeat(3,"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}h1{font-size:34px!important}}
 @media(max-width:560px){div[style*="grid-template-columns"]{grid-template-columns:1fr!important}}
 img{max-width:100%}
+.rv-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rv-track{display:flex;gap:16px;width:max-content;animation:rv-scroll 60s linear infinite}
+.rv-wrap:hover .rv-track,.rv-wrap:focus-within .rv-track{animation-play-state:paused}
+.rv{margin:0;flex:0 0 320px;background:#12201a;border:1px solid #1f3328;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px;text-align:right}
+.rv blockquote{margin:0;font-size:15px;color:#e8efe9;line-height:1.8}
+.rv figcaption{font-size:13px;color:#9db0a5}
+.rv-stars{color:#f5b301;letter-spacing:2px;font-size:15px}
+@keyframes rv-scroll{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
 .btn{white-space:nowrap}
 </style>
 </head>
@@ -118,10 +127,19 @@ img{max-width:100%}
 <a href="projects.html" style="color:#3ddc97;font-weight:600">All projects →</a>
 </div>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
-<div class="card"><div class="ph" style="width:100%;aspect-ratio:16 / 10;background:#0e1a15;display:flex;align-items:center;justify-content:center;color:#9db0a5;font-size:14px">Project image</div><div style="padding:20px"><span class="chip">Client work</span><h3 style="margin:10px 0 4px;font-size:19px">Dawak Platform</h3><div style="font-size:14px;color:#9db0a5">SaaS for real-time medicine search across pharmacies</div></div></div>
+<div class="card"><div class="ph" style="width:100%;aspect-ratio:16 / 10;background:#0e1a15;display:flex;align-items:center;justify-content:center;color:#9db0a5;font-size:14px">Project image</div><div style="padding:20px"><span class="chip">Work experience</span><h3 style="margin:10px 0 4px;font-size:19px">Dawak Platform</h3><div style="font-size:14px;color:#9db0a5">SaaS for real-time medicine search across pharmacies</div></div></div>
 <div class="card"><div style="width:100%;aspect-ratio:16 / 10;background:#0e1a15;display:flex;gap:3%;justify-content:center;align-items:center;padding:4%;box-sizing:border-box;overflow:hidden"><img src="../assets/img/azkar-home.png" alt="Screenshot of the Azkar app" width="360" height="654" loading="lazy" style="width:27%;height:auto;object-fit:contain;border-radius:10px;border:1px solid #1f3328"><img src="../assets/img/azkar-tasbih.png" alt="Screenshot of the Azkar app" width="360" height="654" loading="lazy" style="width:27%;height:auto;object-fit:contain;border-radius:10px;border:1px solid #1f3328"><img src="../assets/img/azkar-city-picker.png" alt="Screenshot of the Azkar app" width="360" height="654" loading="lazy" style="width:27%;height:auto;object-fit:contain;border-radius:10px;border:1px solid #1f3328"></div><div style="padding:20px"><span class="chip">Android app</span><h3 style="margin:10px 0 4px;font-size:19px">Azkar app</h3><div style="font-size:14px;color:#9db0a5">Remote content and offline prayer times · Public code</div></div></div>
 <div class="card"><div class="ph" style="width:100%;aspect-ratio:16 / 10;background:#0e1a15;display:flex;align-items:center;justify-content:center;color:#9db0a5;font-size:14px">Project image</div><div style="padding:20px"><span class="chip">Android app</span><h3 style="margin:10px 0 4px;font-size:19px">Quran memorization center system</h3><div style="font-size:14px;color:#9db0a5">Offline SQLite-to-PostgreSQL sync</div></div></div>
 </div>
+</div>
+
+<div style="padding:80px 0 0">
+<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+<h2 style="margin:0;font-size:32px">Client reviews</h2>
+<a href="https://khamsat.com/user/motasem_anwar" style="color:#3ddc97;font-weight:600">All reviews on Khamsat →</a>
+</div>
+<p style="margin:0 0 24px;color:#9db0a5"><span dir="ltr">5.0 ★</span> from 7 reviews on Khamsat, quoted in the original Arabic.</p>
+<div class="rv-wrap" dir="ltr"><div class="rv-track"><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>مهندس معتصم مهندس موهوب و خبير ، أتعامل معه منذ فترة طويلة ، مسرور بوجوده، اضافة كبيرة للمشروع.</blockquote><figcaption><bdi>Mohammed T.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>شخص طيب ومتعاون وفاهم في عمله</blockquote><figcaption><bdi>سلطان ا.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>فاهم وأمين ومحترف في موضوع django apis. أنصح به بشدة وسوف أتعامل معها في مرات قادمة إن شاء الله</blockquote><figcaption><bdi>Yousef Z.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>شغل احترافي وشخص امين اشكرك جدا جدا</blockquote><figcaption><bdi>Munzer K.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>جودة ممتازة</blockquote><figcaption><bdi>حجاج ا.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>اكثر من رائع</blockquote><figcaption><bdi>Ammar A.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>الله يعطيه العافية خدمة سريعة وممتازة</blockquote><figcaption><bdi>Itana C.</bdi> · خمسات</figcaption></figure><div aria-hidden="true" style="display:contents"><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>مهندس معتصم مهندس موهوب و خبير ، أتعامل معه منذ فترة طويلة ، مسرور بوجوده، اضافة كبيرة للمشروع.</blockquote><figcaption><bdi>Mohammed T.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>شخص طيب ومتعاون وفاهم في عمله</blockquote><figcaption><bdi>سلطان ا.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>فاهم وأمين ومحترف في موضوع django apis. أنصح به بشدة وسوف أتعامل معها في مرات قادمة إن شاء الله</blockquote><figcaption><bdi>Yousef Z.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>شغل احترافي وشخص امين اشكرك جدا جدا</blockquote><figcaption><bdi>Munzer K.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>جودة ممتازة</blockquote><figcaption><bdi>حجاج ا.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>اكثر من رائع</blockquote><figcaption><bdi>Ammar A.</bdi> · خمسات</figcaption></figure><figure class="rv" data-keep dir="rtl" lang="ar"><div class="rv-stars" aria-label="5 من 5">★★★★★</div><blockquote>الله يعطيه العافية خدمة سريعة وممتازة</blockquote><figcaption><bdi>Itana C.</bdi> · خمسات</figcaption></figure></div></div></div>
 </div>
 
 <div id="contact" style="margin:80px 0 0;padding:48px;border-radius:24px;background:#12201a;border:1px solid #1f3328;text-align:center">
@@ -132,12 +150,13 @@ img{max-width:100%}
 <a class="btn" href="https://wa.me/972597204978" style="border:1px solid #2a4538">WhatsApp</a>
 <a class="btn" href="https://linkedin.com/in/motasem-mbyd" style="border:1px solid #2a4538">LinkedIn</a>
 <a class="btn" href="https://khamsat.com/user/motasem_anwar" style="border:1px solid #2a4538">Khamsat</a>
+<a class="btn" href="https://www.fiverr.com/s/YLeq3vl" style="border:1px solid #2a4538">Fiverr</a>
 </div>
 </div>
 
 <div style="padding:40px 0 48px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#9db0a5;font-size:14px">
 <span>© Motasem Al-Mobayyed</span>
-<span><a href="https://github.com/Motasem20007204978">GitHub</a> · <a href="https://github.com/Motasem20007204978/CV">CV repo</a> · <a href="https://x.com/MotasemMobayyed">X</a></span>
+<span><a href="https://github.com/Motasem20007204978">GitHub</a> · <a href="https://github.com/Motasem20007204978/CV">CV repo</a> · <a href="https://x.com/m3tsm_anwr">X</a></span>
 </div>
 
 </div>
