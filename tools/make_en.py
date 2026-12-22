@@ -11,6 +11,36 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+ # experience (MOHAMMED TARFA LIMITED, TechCare) and client projects
+ ('البحث عن الأدوية وتوزيع الطلبات على الصيدليات بإرسال متتالي (Django وDRF وCelery وRedis)', 'Medicine search and order distribution with sequential pharmacy dispatch (Django, DRF, Celery, Redis)'),
+ ('خوارزميات ترتيب الصيدليات وإيقاف غير النشطة: تقييم صحة، مستويات، تخصص ومسافة، وحد يومي حسب المنطقة الزمنية', 'Pharmacy ranking and inactivation algorithms: health scoring, tiers, specialty and distance, and timezone-aware daily caps'),
+ ('تكامل WhatsApp Cloud API (قوالب وFlows وOTP) مع تحقق HMAC من الـ webhooks', 'WhatsApp Cloud API integration (templates, Flows, OTP) with HMAC-verified webhooks'),
+ ('محرك إعلانات حسب نية البحث باستهداف جغرافي وفوترة غير متزامنة وبوت واتساب للمعلنين', 'Intent-based ads engine with geo targeting, async billing and a WhatsApp bot for advertisers'),
+ ('تحقق وتصنيف للأدوية بالذكاء الاصطناعي، وجسر مزامنة مؤمَّن بـ HMAC بين دواك وChmala', 'AI medicine validation and classification, and an HMAC-secured sync bridge between Dawak and Chmala'),
+ ('Chmala: مصادقة OTP وJWT، وبحث trigram في PostgreSQL بفهارس GIN', 'Chmala: OTP and JWT authentication, and PostgreSQL trigram search with GIN indexes'),
+ ('البنية: Docker Compose وWebSockets وS3 ومراقبة وتقوية CI، ونشر على Fly.io وCoolify', 'Infrastructure: Docker Compose, WebSockets, S3, observability and CI hardening, deployed on Fly.io and Coolify'),
+ ('مهندس Backend</h3>', 'Backend Engineer</h3>'),
+ ('style="color:#3ddc97">دواك</a> و<a', 'style="color:#3ddc97">Dawak</a> and <a'),
+ ('مطوّر Full-Stack', 'Full-Stack Developer'),
+ (' · منصة صحية', ' · health platform'),
+ ('إعادة هيكلة منصة Django وWagtail قائمة لتسهيل الصيانة', 'Restructured an existing Django and Wagtail platform for maintainability'),
+ ('واجهة لتحليل الوجبات بالذكاء الاصطناعي: صورة الوجبة ← المكونات والقيم الغذائية ونصائح لمرضى السكري (Gemini)', 'AI meal analyzer API: meal photo → ingredients, nutrition values and diabetes advice (Gemini)'),
+ ('تحسين الواجهة الأمامية وتطبيق توصيات تقرير SEO، وتحسين المدونة وحاسبة عمر القلب', 'Improved the frontend, applied an SEO report, and optimized the blog and heart-age calculator'),
+ (' · مشروع التخرج: نظام إدارة صيدلية', ' · Graduation project: drug store management system'),
+ ('مشروع التخرج 2023', 'Graduation project 2023'),
+ ('خبرة عمل', 'Work experience'),
+ ('منصة Chmala', 'Chmala platform'),
+ ('منصة TechCare', 'TechCare platform'),
+ ('نظام للصيادلة متزامن مع دواك: مصادقة OTP وJWT، بحث trigram بفهارس GIN، ومزامنة أحداث عبر Celery.', 'System for pharmacists synced with Dawak: OTP and JWT auth, trigram search with GIN indexes, and Celery event sync.'),
+ ('منصة صحية بـ Django وWagtail: إعادة هيكلة، تحليل صور الوجبات بالذكاء الاصطناعي، وتحسين الواجهة وSEO.', 'Django and Wagtail health platform: restructuring, AI meal-photo analysis, and frontend and SEO improvements.'),
+ ('نظام إدارة العملاء المحتملين', 'Leads management system'),
+ ('واجهة REST لشركات B2B: مصادقة OTP وصلاحيات، ودورة حياة العملاء المحتملين وتوزيعهم وإشعاراتهم. دوري: مهندس Backend ومصمّم النظام.', 'B2B REST API: OTP auth and roles, lead lifecycle, allocation and notifications. My role: backend engineer and system architect.'),
+ ('نظام توصيل الطعام', 'Food delivery system'),
+ ('واجهات للطلبات والدفع وإدارة المطاعم بصلاحيات متعددة ومصادقة OTP. دوري: مهندس Backend ومصمّم النظام.', 'APIs for orders, payments and restaurant management with multi-role access and OTP auth. My role: backend engineer and system architect.'),
+ # reviews marquee
+ ('آراء العملاء', 'Client reviews'),
+ ('كل التقييمات على خمسات ←', 'All reviews on Khamsat ←'),
+ ('من 7 تقييمات على خمسات، منقولة كما كتبها أصحابها.', 'from 7 reviews on Khamsat, quoted in the original Arabic.'),
  ('لقطة من نظام مركز القرآن ببيانات تجريبية', 'Screenshot of the Quran center system with sample data'),
  ('تصميم مبدئي لتطبيق روضة المتون بنصوص تجريبية', 'Concept design for the Rawdat Al-Mutoon app with placeholder text'),
  ('صفحة Swagger لواجهة REST الخاصة بمنصة المدرسة الغمارية', 'Swagger page of the Algommaryya School platform REST API'),
@@ -80,8 +110,14 @@ def main():
         open(path, 'w', encoding='utf-8').write(ar_page)
 
         t = base
+        # blocks marked data-keep (quoted client reviews) stay exactly as written
+        kept = re.findall(r'<figure class="rv" data-keep.*?</figure>', t, flags=re.S)
+        for i, k in enumerate(kept):
+            t = t.replace(k, f'@@KEEP{i}@@', 1)
         for a, e in pairs:
             t = t.replace(a, e)
+        for i, k in enumerate(kept):
+            t = t.replace(f'@@KEEP{i}@@', k, 1)
         t = t.replace('@@LINK@@', f'../{n}.html').replace('@@HL@@', 'ar').replace('@@LBL@@', 'العربية')
         t = t.replace('lang="ar" dir="rtl"', 'lang="en" dir="ltr"')
         t = t.replace('IBM+Plex+Sans+Arabic', 'IBM+Plex+Sans').replace('"IBM Plex Sans Arabic"', '"IBM Plex Sans"')
@@ -97,7 +133,7 @@ def main():
         t = t.replace('</style>', '.btn{white-space:nowrap}\n</style>', 1)
         t = t.replace(' ←<', ' →<')
         t = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + alt_links(n)[1] + m.group(2), t)
-        left = sorted(set(re.findall(r'[\u0600-\u06FF]+', t)))
+        left = sorted(set(re.findall(r'[\u0600-\u06FF]+', re.sub(r'<figure class="rv" data-keep.*?</figure>', '', t, flags=re.S))))
         open(os.path.join(ROOT, 'en', f'{n}.html'), 'w', encoding='utf-8').write(t)
         print(n, 'Arabic words left in EN:', left)
 
