@@ -46,6 +46,8 @@ EXTRA = [
  ('مهندس Backend ومصمّم أنظمة', 'Backend Engineer & System Architect'),
  ('عمل حر: مشاريع لعملاء', 'Freelance: client projects'),
  ('أداة لجمع الوصفات من موقع أطيب طبخة (Selenium وBeautifulSoup) باستخراج متوازٍ عبر multiprocessing وتصدير JSON', 'Recipe scraper for Atyab Tabkha (Selenium, BeautifulSoup) with parallel extraction via multiprocessing and JSON export'),
+ ('عملت على:', 'Worked on:'),
+ ('ومشاريع لعملاء على خمسات ومستقل', 'and client projects on Khamsat and Mostaql'),
  # reviews marquee
  ('آراء العملاء', 'Client reviews'),
  ('كل التقييمات على خمسات ←', 'All reviews on Khamsat ←'),
@@ -131,7 +133,7 @@ def main():
         t = t.replace('lang="ar" dir="rtl"', 'lang="en" dir="ltr"')
         t = t.replace('IBM+Plex+Sans+Arabic', 'IBM+Plex+Sans').replace('"IBM Plex Sans Arabic"', '"IBM Plex Sans"')
         t = t.replace('padding:0 18px 0 0', 'padding:0 0 0 18px').replace('margin:0 0 6px 6px', 'margin:0 6px 6px 0')
-        t = t.replace('src="assets/', 'src="../assets/')
+        t = t.replace('src="assets/', 'src="../assets/').replace('href="assets/', 'href="../assets/')
         t = t.replace(f'content="{SITE}/', f'content="{SITE}/en/').replace(f'content="{SITE}/en/en/', f'content="{SITE}/en/')
         t = t.replace('<meta property="og:locale"', '<meta property="og:locale"')
         t = re.sub(r'<link rel="canonical"[^>]*>\n', '', t)
