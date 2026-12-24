@@ -39,6 +39,13 @@ EXTRA = [
  ('واجهة REST لشركات B2B: مصادقة OTP وصلاحيات، ودورة حياة العملاء المحتملين وتوزيعهم وإشعاراتهم. دوري: مهندس Backend ومصمّم النظام.', 'B2B REST API: OTP auth and roles, lead lifecycle, allocation and notifications. My role: backend engineer and system architect.'),
  ('نظام توصيل الطعام', 'Food delivery system'),
  ('واجهات للطلبات والدفع وإدارة المطاعم بصلاحيات متعددة ومصادقة OTP. دوري: مهندس Backend ومصمّم النظام.', 'APIs for orders, payments and restaurant management with multi-role access and OTP auth. My role: backend engineer and system architect.'),
+ ('نظام توصيل طعام: واجهات للمطاعم والعملاء والتوصيل (قوائم وطلبات وأوقات عمل ومحافظ)، مصادقة OTP بالرسائل وخدمة دفع', 'Food delivery system: APIs for restaurants, customers and deliveries (menus, orders, working hours, wallets), SMS OTP auth and a payment service'),
+ ('نفس النظام: محادثات وإشعارات لحظية بـ WebSockets، مهام Celery وRedis، ومراقبة بـ Prometheus وJaeger', 'Same system: real-time chats and notifications over WebSockets, Celery and Redis jobs, and monitoring with Prometheus and Jaeger'),
+ ('سوق بيانات عملاء محتملين: فلترة حسب المجال والدولة والسعر، مصادقة OTP، لوحتا عميل وموظفين، وإشعارات لحظية', 'Leads marketplace: filtering by field, country and price, OTP auth, customer and staff panels, and real-time notifications'),
+ ('تحليل متطلبات العملاء عن بُعد وتقدير النطاق والاتفاق على خطة التسليم', 'Analyzed remote clients\' requirements, estimated scope and agreed delivery plans'),
+ ('مهندس Backend ومصمّم أنظمة', 'Backend Engineer & System Architect'),
+ ('عمل حر: مشاريع لعملاء', 'Freelance: client projects'),
+ ('أداة لجمع الوصفات من موقع أطيب طبخة (Selenium وBeautifulSoup) باستخراج متوازٍ عبر multiprocessing وتصدير JSON', 'Recipe scraper for Atyab Tabkha (Selenium, BeautifulSoup) with parallel extraction via multiprocessing and JSON export'),
  # reviews marquee
  ('آراء العملاء', 'Client reviews'),
  ('كل التقييمات على خمسات ←', 'All reviews on Khamsat ←'),
