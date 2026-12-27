@@ -30,7 +30,7 @@ EXTRA = [
  ('خبرة فعلية: ', 'Done before: '),
  ('بنيت واجهات دواك وChmala، وسوق الـLeads، ونظام توصيل الطعام', 'Built the APIs for Dawak and Chmala, the leads marketplace and the food delivery system'),
  ('استخرجت أكثر من 100,000 سجل لمنصة معروف، وكشطت وصفات أطياب طبخة لـTechCare', 'Extracted 100,000+ records from Maroof, and scraped Atyab Tabkha recipes for TechCare'),
- ('صمّمت بوت رفع ألبومات لمنصة المدرسة بـ aiogram (قيد التطوير)', 'Designed a photo-album upload bot for the school platform with aiogram (in development)'),
+ ('طوّرت بوت رفع ألبومات لمنصة المدرسة بـ aiogram وبمساعدة Claude Code', 'Built a photo-album upload bot for the school platform with aiogram and Claude Code'),
  ('منصة المدرسة الغمارية: موقع عربي بلوحة تحرير، بحث عربي، ورفع ملفات حتى 2 GB', 'Algommaryya School platform: Arabic site with an editing panel, Arabic search and uploads up to 2 GB'),
  ('سوق الـLeads: لوحتا عميل وموظفين، أرصدة ومعاملات، وصلاحيات حسب الدور', 'Leads marketplace: customer and staff panels, balances and transactions, and role-based permissions'),
  ('خادم MCP لمنصة المدرسة بموافقة المسؤول، وتحقق الأدوية بالذكاء الاصطناعي في دواك', 'An MCP server for the school platform with admin approval, and AI medicine validation at Dawak'),
