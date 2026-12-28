@@ -11,6 +11,7 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    (">بعيد</a>", ">Baaeed</a>"),
     ("اختبار تحمّل بـ Locust و Claude Code على نسخة محلية بنواتين وبيانات مولّدة: 100 زائر متزامن، p95 يساوي 91 ms، بدون أخطاء.",
      "Load-tested a local 2-core copy on generated data with Locust and Claude Code: 100 simultaneous visitors at a 91 ms p95 with no errors."),
  ('مهندس برمجيات متخصص في أنظمة الـBackend وربطها بالذكاء الاصطناعي. أصمّم الواجهات وقواعد البيانات والتخزين المؤقت والمصادقة، وأنشر وأراقب ما أبنيه. Python وDjango أقوى أدواتي، وأنتقل بين التقنيات بالأساسيات، كما في تطبيق Flutter الذي أبنيه الآن. أستخدم أدوات الذكاء الاصطناعي في البرمجة وأراجع كل مخرجاتها بنفسي، وأتعلّم حاليًا هندسة الذكاء الاصطناعي: أساسيات تعلّم الآلة والنماذج، وRAG، والبحث الدلالي، وتقييم مخرجات النماذج.', "Software engineer focused on backend systems and AI integrations. I design APIs, databases, caching and authentication, then deploy and monitor what I build. Python and Django are my strongest tools, and I move between stacks on engineering fundamentals, as with the Flutter app I'm building now. I use AI coding tools and review every output myself, and I'm currently learning AI engineering: machine learning and model fundamentals, RAG, semantic search, and evaluating model output."),
