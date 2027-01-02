@@ -14,6 +14,7 @@ One fact, one source, then copy outward. Never edit a platform first.
 
 - [ ] README with screenshots in the repo
 - [ ] Add it to the CV YAML and rebuild the PDFs
+- [ ] Add its details page in `tools/make_projects.py`, then run `make_en.py` followed by `make_projects.py`
 - [ ] Add a card to `projects.html` and to the home page if it is a highlight
 - [ ] Add it to the profile README if it is pinned
 - [ ] Update the platform profiles that list projects

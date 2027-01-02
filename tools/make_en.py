@@ -11,6 +11,9 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    ('مشاريع العملاء تُعرض على مستوى المعمارية فقط.', 'Client projects are shown at architecture level only.'),
+    ('التفاصيل والصور', 'Details and images'),
+    ('اختر مشروعاً لترى التفاصيل وسير العمل والصور.', 'Pick a project to see its details, workflow and images.'),
     ('صفحة Swagger لواجهة منصة التواصل', 'Swagger page of the social platform API'),
     ('مخطط قاعدة بيانات نظام الصيدلية', 'Database diagram of the pharmacy system'),
     ('عيّنة من البيانات المستخرجة في جدول', 'Sample of the extracted data in a table'),
