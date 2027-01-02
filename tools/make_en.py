@@ -11,6 +11,23 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    ('<option>تجهيز مشروع مبني بالذكاء الاصطناعي</option>', '<option>Harden an AI-built project</option>'),
+    ('<option>مراقبة وتنبيهات</option>', '<option>Monitoring and alerts</option>'),
+    ('تجهيز مشروع مبني بأدوات الذكاء الاصطناعي للإنتاج', 'Making an AI-built project production-ready'),
+    ('تجهيز مشروعك المبني بالذكاء الاصطناعي للإنتاج', 'Harden your AI-built project'),
+    ('أراجع كود مشروعك كمهندس برمجيات وأصلح المهم: الأمان والأداء والاعتمادية. الأنسب لمشاريع Python وDjango.', 'I review your code as a software engineer and fix what matters: security, performance and reliability. Best fit: Python and Django projects.'),
+    ('تقرير بالمشاكل مرتّبة حسب الخطورة', 'A report of the problems ranked by risk'),
+    ('إصلاح أهم خمس مشاكل: الصلاحيات والأسرار والتحقق من المدخلات والاستعلامات البطيئة والتخزين المؤقت', 'Fixes for the top five: permissions, secrets, input validation, slow queries and caching'),
+    ('قياسات قبل الإصلاح وبعده، وملاحظة على كل تغيير', 'Before-and-after measurements, with a note on every change'),
+    ('أستخدم أدوات الذكاء الاصطناعي في عملي وأراجع كل مخرجاتها، وفي منصة المدرسة حددت بنفسي التخزين المؤقت والأقفال والفهارس', 'I use AI coding tools and review every output; on the school platform I specified the caching, locks and indexes myself'),
+    ('مراقبة وتنبيهات للنظام الخلفي', 'Monitoring and alerts for a backend'),
+    ('مراقبة وتنبيهات لنظامك الخلفي', 'Monitoring and alerts for your backend'),
+    ('اعرف بالمشكلة قبل أن يخبرك عملاؤك: مراقبة وتنبيهات لنظامك بـ Docker.', 'Know about a problem before your customers tell you: monitoring and alerts for your backend with Docker.'),
+    ('مقاييس Prometheus للتطبيق والسيرفر: الطلبات والأخطاء وزمن الاستجابة', 'Prometheus metrics for app and server: requests, errors and response time'),
+    ('لوحة Grafana بأهم الأرقام', 'A Grafana dashboard with the key numbers'),
+    ('حتى خمس قواعد تنبيه تصل إلى Telegram أو Slack', 'Up to five alert rules sent to Telegram or Slack'),
+    ('إعداد Docker Compose مع شرح مكتوب', 'A Docker Compose setup with written notes'),
+    ('ركّبت مراقبة Prometheus وGrafana لدواك، وأضفت Prometheus وAlertmanager وJaeger وLoki لنظام توصيل طعام', 'I set up Prometheus and Grafana on Dawak, and added Prometheus, Alertmanager, Jaeger and Loki to a food delivery system'),
     ('<img class="zoom" src="assets/img/svc/25.jpg"', '<img class="zoom" src="assets/img/service-bot-en.png"'),
     ('<img class="zoom" src="assets/img/svc/05.jpg"', '<img class="zoom" src="assets/img/service-deploy-en.png"'),
     ('service-bot-ar.png', 'service-bot-en.png'),
