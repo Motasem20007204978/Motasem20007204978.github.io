@@ -11,6 +11,19 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    ('service-bot-ar.png', 'service-bot-en.png'),
+    ('alt="رسم توضيحي لبوت بأزرار"', 'alt="Illustration of a button bot"'),
+    ('service-mcp-ar.png', 'service-mcp-en.png'),
+    ('alt="رسم توضيحي لخادم MCP بموافقة المسؤول"', 'alt="Illustration of an MCP server with admin approval"'),
+    ('service-flows-ar.png', 'service-flows-en.png'),
+    ('alt="رسم توضيحي لنموذج داخل المحادثة"', 'alt="Illustration of a form inside a chat"'),
+    ('service-deploy-ar.png', 'service-deploy-en.png'),
+    ('alt="رسم توضيحي لنشر Django"', 'alt="Illustration of a Django deployment"'),
+    ('alt="توثيق Swagger لنظام توصيل الطعام"', 'alt="Swagger docs of the food delivery system"'),
+    ('alt="صورة توضيحية لمخرجات سكربت جمع البيانات"', 'alt="Illustrative scraper output"'),
+    ('alt="لوحة تحكم منصة المدرسة"', 'alt="Admin dashboard of the school platform"'),
+    ('alt="لوحة نظام العملاء المحتملين، ببيانات وهمية"', 'alt="Leads system admin, fictional data"'),
+    ('alt="شاشة تطبيق الأذكار"', 'alt="Azkar app screen"'),
     ('مشاريع العملاء تُعرض على مستوى المعمارية فقط.', 'Client projects are shown at architecture level only.'),
     ('التفاصيل والصور', 'Details and images'),
     ('اختر مشروعاً لترى التفاصيل وسير العمل والصور.', 'Pick a project to see its details, workflow and images.'),

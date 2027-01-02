@@ -12,6 +12,7 @@ T = {'problem': ('المشكلة', 'The problem'), 'built': ('ما عملته', 
      'shots': ('صور', 'Screenshots'), 'back': ('كل المشاريع', 'All projects')}
 EMPLOYER = ('خبرة عمل في MOHAMMED TARFA LIMITED. تُعرض على مستوى المعمارية فقط، بدون بيانات عملاء.',
             'Work experience at MOHAMMED TARFA LIMITED, shown at architecture level only, with no client data.')
+CLIENT_SHOTS = ('عمل لعميل والكود خاص. الصور من تشغيل محلي ببيانات وهمية.', 'Client work with private code. Screenshots are from a local run with fictional data.')
 CLIENT = ('عمل لعميل والكود خاص. تُعرض على مستوى المعمارية فقط.', 'Client work with private code, shown at architecture level only.')
 
 P = {}
@@ -74,15 +75,17 @@ add('techcare', ('منصة TechCare', 'TechCare platform'), ('منصة صحية 
     flows=[(('تحليل الوجبة', 'Meal analysis'), [('صورة الوجبة', 'Meal photo'), ('واجهة DRF', 'DRF API'), ('Gemini', 'Gemini'), ('مكونات وقيم غذائية ونصائح', 'Ingredients, nutrition, advice')])],
     shots=[('techcare.jpg', ('الصفحة الرئيسية', 'Home page'))], links=[('https://techcare.health/', ('techcare.health', 'techcare.health'))])
 
-add('leads', ('نظام إدارة العملاء المحتملين', 'Leads management system'), ('سوق لبيانات العملاء المحتملين. دوري: مهندس Backend.', 'A leads data marketplace. My role: backend engineer.'), note=CLIENT,
+add('leads', ('نظام إدارة العملاء المحتملين', 'Leads management system'), ('سوق لبيانات العملاء المحتملين. دوري: مهندس Backend.', 'A leads data marketplace. My role: backend engineer.'), note=CLIENT_SHOTS,
     built=[('توزيع بالتناوب يراعي رصيد العميل وحدّه اليومي.', 'Round-robin allocation that respects balance and daily cap.'), ('فحص جودة: التكرار، الـVPN، دولة الـIP مقابل الهاتف.', 'Quality checks: duplicates, VPN, IP country against phone.'),
            ('مصادقة OTP ولوحتا عميل وموظفين وإشعارات لحظية.', 'OTP auth, customer and staff panels, real-time notifications.')],
-    flows=[(('رحلة الـlead', 'Lead journey'), [('وصول البيانات', 'Lead arrives'), ('فحص الجودة', 'Quality checks'), ('توزيع بالتناوب', 'Round-robin'), ('خصم الرصيد وإشعار', 'Charge and notify')])])
+    flows=[(('رحلة الـlead', 'Lead journey'), [('وصول البيانات', 'Lead arrives'), ('فحص الجودة', 'Quality checks'), ('توزيع بالتناوب', 'Round-robin'), ('خصم الرصيد وإشعار', 'Charge and notify')])],
+    shots=[('leads-admin.png', ('العملاء المحتملون في لوحة الإدارة، ببيانات وهمية', 'Leads in the admin, fictional data')), ('leads-prices.png', ('الأسعار حسب الدولة والمجال', 'Prices per country and field')), ('leads-swagger.png', ('توثيق الواجهة (Swagger)', 'API docs (Swagger)'))])
 
-add('food-delivery', ('نظام توصيل الطعام', 'Food delivery system'), ('مطاعم وعملاء وتوصيل. دوري: مهندس Backend.', 'Restaurants, customers and deliveries. My role: backend engineer.'), note=CLIENT,
+add('food-delivery', ('نظام توصيل الطعام', 'Food delivery system'), ('مطاعم وعملاء وتوصيل. دوري: مهندس Backend.', 'Restaurants, customers and deliveries. My role: backend engineer.'), note=CLIENT_SHOTS,
     built=[('قوائم وطلبات ومحافظ ودفع.', 'Menus, orders, wallets and payments.'), ('مصادقة OTP ومحادثات وإشعارات لحظية.', 'OTP auth, real-time chat and notifications.'),
            ('أضفت لاحقاً من عندي مراقبة بـ Prometheus و Alertmanager و Jaeger وتنبيهات Slack.', 'Later added, on my own, Prometheus, Alertmanager, Jaeger and Slack alerts.')],
-    flows=[(('الطلب', 'Order'), [('العميل يطلب', 'Customer orders'), ('الدفع', 'Payment'), ('المطعم', 'Restaurant'), ('التوصيل', 'Delivery')])])
+    flows=[(('الطلب', 'Order'), [('العميل يطلب', 'Customer orders'), ('الدفع', 'Payment'), ('المطعم', 'Restaurant'), ('التوصيل', 'Delivery')])],
+    shots=[('food-orders.png', ('الطلبات في لوحة الإدارة، ببيانات وهمية', 'Orders in the admin, fictional data')), ('food-meals.png', ('الوجبات', 'Meals')), ('food-branches.png', ('فروع المطاعم', 'Restaurant branches')), ('food-swagger.png', ('توثيق الواجهة (Swagger)', 'API docs (Swagger)'))])
 
 add('azkar', ('تطبيق الأذكار', 'Azkar app'), ('أذكار وأوراد مع عدّاد وأوقات صلاة دون إنترنت.', 'Azkar with a tap counter and offline prayer times.'),
     problem=('العمل دون إنترنت، وتعديل النصوص دون إصدار تطبيق جديد.', 'Work offline, and fix texts without shipping a new app.'),
@@ -132,7 +135,7 @@ add('drugstore', ('نظام إدارة صيدلية', 'Drug store management sys
 add('scraping', ('مشاريع جمع البيانات', 'Data scraping projects'), ('استخراج وتنظيف وتخزين البيانات.', 'Extracting, cleaning and storing data.'),
     built=[('أكثر من 100,000 سجل من واجهات عامة.', 'Over 100,000 records from public APIs.'), ('multiprocessing قلّصت الزمن أكثر من 60%.', 'Multiprocessing cut run time by over 60%.'), ('استخراج وصفات وصور وتحويلها إلى PDF.', 'Recipe extraction, and images converted to PDF.')],
     flows=[(('خط العمل', 'Pipeline'), [('المواقع وواجهات API', 'Sites and APIs'), ('عمال متوازيون', 'Parallel workers'), ('تنظيف', 'Cleaning'), ('SQLite و JSON', 'SQLite and JSON')])],
-    shots=[('scraping-output.jpg', ('عيّنة من البيانات', 'Sample output'))])
+    shots=[('scraping-output.jpg', ('عيّنة من البيانات', 'Sample output')), ('scraping-shops-illustrative.png', ('صورة توضيحية بصفوف مختلقة حسب مخطط السكربت', 'Illustrative: invented rows following the scraper schema')), ('scraping-games-illustrative.png', ('صورة توضيحية: حقول متطلبات الألعاب', 'Illustrative: game requirement fields'))])
 
 STYLE = '''<style>.pj{max-width:900px;margin:0 auto;padding:32px 0 48px}.pj h2{font-size:24px;margin:36px 0 12px}.pj p,.pj li{color:#b6c7bd}
 .steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 18px}.step{background:#12201a;border:1px solid #2a4538;border-radius:12px;padding:10px 16px;font-size:15px}
@@ -161,7 +164,7 @@ def page(slug, d, i, shell):
     if 'bugs' in d:
         b.append(f'<h2>{t(T["bugs"])}</h2>' + ''.join(f'<div class="card bug"><b>{html.escape((a, e)[i])}</b><span>{t(T["fix"])}: {html.escape((f, g)[i])}</span></div>' for a, e, f, g in d['bugs']))
     if 'shots' in d:
-        wide = any(f.startswith(('alghommaria', 'social', 'drugstore', 'scraping', 'rawdat', 'dawak', 'chmala', 'techcare')) for f, _ in d['shots'])
+        wide = any(f.startswith(('alghommaria', 'social', 'drugstore', 'scraping', 'rawdat', 'dawak', 'chmala', 'techcare', 'food', 'leads')) for f, _ in d['shots'])
         b.append(f'<h2>{t(T["shots"])}</h2><div class="{"wide" if wide else "shots"}">' + ''.join(fig(*x) for x in d['shots']) + '</div>')
     b.append('</main>')
     url = f'{SITE}/{"" if i == 0 else "en/"}projects/{slug}.html'
