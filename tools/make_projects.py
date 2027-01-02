@@ -126,7 +126,8 @@ add('social-api', ('واجهة منصة التواصل الاجتماعي', 'Soc
 
 add('drugstore', ('نظام إدارة صيدلية', 'Drug store management system'), ('مشروع التخرج 2023.', 'Graduation project, 2023.'),
     built=[('مخزون الأدوية والطلبات والمستخدمون.', 'Drug inventory, orders and users.'), ('صلاحيات للمدير والصيدلية.', 'Admin and pharmacy roles.'), ('إشعارات WebSocket و Swagger.', 'WebSocket notifications and Swagger.')],
-    shots=[('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
+    shots=[('drugstore-swagger.png', ('صفحة Swagger من تشغيل محلي', 'Swagger page from a local run')), ('drugstore-admin.png', ('تعديل دواء في لوحة الإدارة، ببيانات تجريبية', 'Editing a drug in the admin, demo data')),
+           ('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('scraping', ('مشاريع جمع البيانات', 'Data scraping projects'), ('استخراج وتنظيف وتخزين البيانات.', 'Extracting, cleaning and storing data.'),
     built=[('أكثر من 100,000 سجل من واجهات عامة.', 'Over 100,000 records from public APIs.'), ('multiprocessing قلّصت الزمن أكثر من 60%.', 'Multiprocessing cut run time by over 60%.'), ('استخراج وصفات وصور وتحويلها إلى PDF.', 'Recipe extraction, and images converted to PDF.')],
