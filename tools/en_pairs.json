@@ -364,8 +364,8 @@
 "Azkar app"
 ],
 [
-"تطبيق يعمل دون إنترنت للمعلمين والإدارة وأولياء الأمور، مع مزامنة SQLite إلى PostgreSQL وتحديث تلقائي للتطبيق.",
-"An offline app for teachers, administration and parents, with SQLite-to-PostgreSQL sync and automatic app updates."
+"تطبيق يعمل دون إنترنت للمعلمين والإدارة وأولياء الأمور، مع مزامنة SQLite إلى PostgreSQL وتنبيه داخل التطبيق بالإصدارات الجديدة.",
+"An offline app for teachers, administration and parents, with SQLite-to-PostgreSQL sync and an in-app notice for new versions."
 ],
 [
 "تطبيقا أندرويد بـ Flet: مركز قرآن يعمل دون إنترنت، وتطبيق أذكار",
