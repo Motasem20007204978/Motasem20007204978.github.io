@@ -84,7 +84,7 @@ EXTRA = [
  ('واجهة لتحليل الوجبات بالذكاء الاصطناعي: صورة الوجبة ← المكونات والقيم الغذائية ونصائح لمرضى السكري (Gemini)', 'AI meal analyzer API: meal photo → ingredients, nutrition values and diabetes advice (Gemini)'),
  ('تحسين الواجهة الأمامية وتطبيق توصيات تقرير SEO، وتحسين المدونة وحاسبة عمر القلب', 'Improved the frontend, applied an SEO report, and optimized the blog and heart-age calculator'),
  (' · مشروع التخرج: نظام إدارة صيدلية', ' · Graduation project: drug store management system'),
- ('مشروع التخرج 2023', 'Graduation project 2023'),
+ ('مشروع التخرج 2024', 'Graduation project 2024'),
  ('خبرة عمل', 'Work experience'),
  ('منصة Chmala', 'Chmala platform'),
  ('منصة TechCare', 'TechCare platform'),

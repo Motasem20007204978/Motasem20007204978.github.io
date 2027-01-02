@@ -127,7 +127,7 @@ add('social-api', ('واجهة منصة التواصل الاجتماعي', 'Soc
            ('social-admin-posts.png', ('لوحة الإدارة ببيانات تجريبية.', 'Admin panel with demo data.')),
            ('social-api-swagger.png', ('صفحة Swagger', 'Swagger page'))], links=[('https://github.com/Motasem20007204978/Social_Media_API', ('الكود على GitHub', 'Code on GitHub'))])
 
-add('drugstore', ('نظام إدارة صيدلية', 'Drug store management system'), ('مشروع التخرج 2023.', 'Graduation project, 2023.'),
+add('drugstore', ('نظام إدارة صيدلية', 'Drug store management system'), ('مشروع التخرج 2024.', 'Graduation project, 2024.'),
     built=[('مخزون الأدوية والطلبات والمستخدمون.', 'Drug inventory, orders and users.'), ('صلاحيات للمدير والصيدلية.', 'Admin and pharmacy roles.'), ('إشعارات WebSocket و Swagger.', 'WebSocket notifications and Swagger.')],
     shots=[('drugstore-swagger.png', ('صفحة Swagger من تشغيل محلي', 'Swagger page from a local run')), ('drugstore-admin.png', ('تعديل دواء في لوحة الإدارة، ببيانات تجريبية', 'Editing a drug in the admin, demo data')),
            ('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
