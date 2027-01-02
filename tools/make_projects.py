@@ -91,7 +91,7 @@ add('azkar', ('تطبيق الأذكار', 'Azkar app'), ('أذكار وأورا
     bugs=[('ملف تالف قد يمنع التطبيق من الإقلاع.', 'A damaged file could stop startup.', 'حفظ ذري واسترجاع من التلف.', 'Atomic saves and recovery.'),
           ('شاشة البداية لا تُرسم حتى ينتهي التحميل.', 'The splash could not paint until loading finished.', 'التحميل في خيط خلفي.', 'Load in a background thread.'),
           ('سهما التالي والسابق معكوسان.', 'Next and previous arrows were swapped.', 'تصحيحهما لاتجاه RTL.', 'Fixed for right-to-left.')],
-    shots=[('azkar-home.png', ('الرئيسية', 'Home')), ('azkar-tasbih.png', ('المسبحة', 'Tasbih counter')), ('azkar-city-picker.png', ('اختيار المدينة', 'City picker'))],
+    shots=[('azkar-home.png', ('الرئيسية', 'Home')), ('azkar-tasbih.png', ('المسبحة', 'Tasbih counter')), ('azkar-city-picker.png', ('اختيار المدينة', 'City picker')), ('azkar-sections.png', ('الأحزاب والوظائف', 'Litanies section')), ('azkar-favorites.png', ('المفضلة', 'Favorites'))],
     links=[('https://github.com/Motasem20007204978/azkar-ghommaryya', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('quran-center', ('نظام حضور وتقييم مركز القرآن', 'Quran center attendance and evaluation'), ('تطبيق أندرويد يعمل دون إنترنت للمعلمين والإدارة وأولياء الأمور.', 'An offline-first Android app for teachers, admins and parents.'),
@@ -117,7 +117,12 @@ add('notes', ('تطبيق ملاحظات بـ Flutter', 'Flutter notes app'), ('
 add('social-api', ('واجهة منصة التواصل الاجتماعي', 'Social media platform API'), ('منشورات ودردشة لحظية وإشعارات.', 'Posts, real-time chat and notifications.'),
     built=[('مصادقة JWT و OAuth.', 'JWT and OAuth authentication.'), ('تخزين مؤقت بـ Redis ومهام Celery.', 'Redis caching and Celery tasks.'), ('WebSockets عبر Django Channels.', 'WebSockets with Django Channels.')],
     flows=[(('الطلب', 'Request'), [('العميل', 'Client'), ('Nginx', 'Nginx'), ('Gunicorn و Django', 'Gunicorn and Django'), ('PostgreSQL و Redis', 'PostgreSQL and Redis'), ('Celery', 'Celery')])],
-    shots=[('social-api-swagger.png', ('صفحة Swagger', 'Swagger page'))], links=[('https://github.com/Motasem20007204978/Social_Media_API', ('الكود على GitHub', 'Code on GitHub'))])
+    shots=[('social-locust-charts.png', ('اختبار تحمّل محلي ببيانات تجريبية: 30 مستخدماً متزامناً، 5210 طلبات دون أخطاء.', 'Local load test on demo data: 30 concurrent users, 5,210 requests, no failures.')),
+           ('social-locust-stats.png', ('نتائج كل مسار: p95 يساوي 18 ms على جهاز محلي.', 'Per-endpoint results: 18 ms p95 on a local machine.')),
+           ('social-prom-rate.png', ('Prometheus: معدّل الطلبات أثناء الاختبار.', 'Prometheus: request rate during the test.')),
+           ('social-flower-tasks.png', ('مهام Celery في Flower.', 'Celery tasks in Flower.')),
+           ('social-admin-posts.png', ('لوحة الإدارة ببيانات تجريبية.', 'Admin panel with demo data.')),
+           ('social-api-swagger.png', ('صفحة Swagger', 'Swagger page'))], links=[('https://github.com/Motasem20007204978/Social_Media_API', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('drugstore', ('نظام إدارة صيدلية', 'Drug store management system'), ('مشروع التخرج 2023.', 'Graduation project, 2023.'),
     built=[('مخزون الأدوية والطلبات والمستخدمون.', 'Drug inventory, orders and users.'), ('صلاحيات للمدير والصيدلية.', 'Admin and pharmacy roles.'), ('إشعارات WebSocket و Swagger.', 'WebSocket notifications and Swagger.')],
