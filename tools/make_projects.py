@@ -39,13 +39,14 @@ add('alghommaria', ('منصة المدرسة الغمارية', 'Algommaryya Sch
            ('alghommaria-admin-dashboard.png', ('لوحة إدارة المحتوى', 'Content admin dashboard')),
            ('school-api-swagger.png', ('توثيق واجهة REST', 'REST API documentation')),
            ('alghommaria-load-test.png', ('اختبار تحمّل على نسخة محلية: 100 زائر متزامن، p95 يساوي 91 ms.', 'Load test on a local copy: 100 simultaneous visitors, 91 ms p95.')),
-           ('alghommaria-album-query.png', ('استعلام الألبومات قبل وبعد، على بيانات مولّدة.', 'Album query before and after, on generated data.'))],
+           ('alghommaria-album-query.png', ('استعلام الألبومات قبل وبعد، على بيانات مولّدة.', 'Album query before and after, on generated data.')), ('svc/06.jpg', ('صفحة عرض: المنصة الحية', 'Showcase: the live platform')), ('svc/01.jpg', ('توثيق الواجهة (Swagger)', 'API docs (Swagger)')), ('svc/11.jpg', ('لوحة إدارة المحتوى', 'Content dashboard')), ('svc/12.jpg', ('البحث العربي', 'Arabic search')), ('svc/13.jpg', ('على الجوال', 'On mobile')), ('svc/07.jpg', ('إعداد Docker Compose', 'Docker Compose setup')), ('svc/25.jpg', ('بوت تيليجرام لرفع الصور (محاكاة)', 'Telegram photo bot (simulation)')), ('svc/26.jpg', ('مراجعة الصور قبل النشر (محاكاة)', 'Photo review before publishing (simulation)')), ('svc/27.jpg', ('ربط الحساب (محاكاة)', 'Account linking (simulation)')), ('svc/28.jpg', ('البحث داخل البوت (محاكاة)', 'Search inside the bot (simulation)'))],
     links=[('https://alghommaria.org/', ('الموقع الحي', 'Live site'))])
 
 add('dawak', ('منصة دواك', 'Dawak platform'),
     ('SaaS للبحث اللحظي عن الأدوية: يتعرّف على الدواء ويسأل الصيدليات القريبة عبر واتساب.',
      'A real-time medicine discovery SaaS: it recognizes the medicine and asks nearby pharmacies over WhatsApp.'),
     note=EMPLOYER,
+    problem=('المريض لا يعرف أي صيدلية قريبة عندها الدواء، والصيدليات ترد في أوقات مختلفة ولأدوية مختلفة.', 'A patient does not know which nearby pharmacy has a medicine, and pharmacies answer at different times about different medicines.'),
     built=[('خط تعرّف على الأدوية باستخدام OpenAI و Anthropic.', 'A medicine recognition pipeline on the OpenAI and Anthropic SDKs.'),
            ('إرسال عبر WhatsApp Flows مع حجز ذري وعمليات متماثلة (Redis).', 'Dispatch over WhatsApp Flows with atomic claims and idempotent transitions (Redis).'),
            ('ترتيب الصيدليات حسب الموقع والمنطقة الزمنية.', 'Pharmacy ranking by location and time zone.'),
@@ -61,6 +62,7 @@ add('dawak', ('منصة دواك', 'Dawak platform'),
 
 add('chmala', ('منصة Chmala', 'Chmala platform'),
     ('نظام للصيادلة متزامن مع دواك.', 'A system for pharmacists that stays in sync with Dawak.'), note=EMPLOYER,
+    problem=('نظامان يحتاجان نفس بيانات الصيدليات دون أن يتعطل أحدهما بتعطل الآخر.', 'Two systems need the same pharmacy data without one failing when the other is down.'),
     built=[('مصادقة OTP و JWT.', 'OTP and JWT authentication.'), ('بحث trigram في PostgreSQL بفهارس GIN.', 'PostgreSQL trigram search with GIN indexes.'),
            ('جسر مزامنة مؤمَّن بـ HMAC مع دواك عبر Celery.', 'An HMAC-secured sync bridge with Dawak on Celery.')],
     bugs=[('حالة الفتح والإغلاق قد تكون خاطئة خارج منطقة زمنية ثابتة.', 'Open/closed status could be wrong outside one fixed time zone.', 'المنطقة الزمنية من إحداثيات الصيدلية، مع دعم أكثر من دوام.', "Time zone from the pharmacy's coordinates, with several shifts a day."),
@@ -70,18 +72,23 @@ add('chmala', ('منصة Chmala', 'Chmala platform'),
 
 add('techcare', ('منصة TechCare', 'TechCare platform'), ('منصة صحية بـ Django و Wagtail.', 'A health platform on Django and Wagtail.'),
     note=('خبرة عمل، تُعرض على مستوى المعمارية فقط.', 'Work experience, shown at architecture level only.'),
+    problem=('منتج صحي قائم يحتاج صيانة أسهل، وتحليل الوجبة من صورة لمرضى السكري.', 'An existing health product needed easier maintenance, and meal analysis from a photo for people with diabetes.'),
     built=[('إعادة هيكلة المشروع لتسهيل الصيانة.', 'Restructured the project for maintainability.'), ('واجهة لتحليل صور الوجبات بـ Gemini.', 'A meal-photo analysis API using Gemini.'),
            ('تحسين الواجهة الأمامية وتطبيق توصيات تقرير SEO.', 'Improved the frontend and applied fixes from an SEO report.'), ('أداة جمع وصفات باستخراج متوازٍ.', 'A recipe scraper with parallel extraction.')],
     flows=[(('تحليل الوجبة', 'Meal analysis'), [('صورة الوجبة', 'Meal photo'), ('واجهة DRF', 'DRF API'), ('Gemini', 'Gemini'), ('مكونات وقيم غذائية ونصائح', 'Ingredients, nutrition, advice')])],
     shots=[('techcare.jpg', ('الصفحة الرئيسية', 'Home page'))], links=[('https://techcare.health/', ('techcare.health', 'techcare.health'))])
 
 add('leads', ('نظام إدارة العملاء المحتملين', 'Leads management system'), ('سوق لبيانات العملاء المحتملين. دوري: مهندس Backend.', 'A leads data marketplace. My role: backend engineer.'), note=CLIENT_SHOTS,
+    problem=('توزيع العملاء المحتملين على المشترين بعدل، دون تجاوز رصيد أحدهم أو حدّه اليومي، ودون بيانات مكررة أو مزيفة.', 'Share leads fairly among buyers without exceeding a balance or daily cap, and without duplicate or fake data.'),
+    decisions=[('إنشاء ملف العميل ورصيده ومعاملاته في مهام Celery بعد نجاح الحفظ (on_commit).', 'Customer profile, balance and transactions are created in Celery tasks after the commit (on_commit).'), ('نشر الـlead تلقائياً في مهمة خلفية.', 'Leads are published automatically by a background task.')],
     built=[('توزيع بالتناوب يراعي رصيد العميل وحدّه اليومي.', 'Round-robin allocation that respects balance and daily cap.'), ('فحص جودة: التكرار، الـVPN، دولة الـIP مقابل الهاتف.', 'Quality checks: duplicates, VPN, IP country against phone.'),
            ('مصادقة OTP ولوحتا عميل وموظفين وإشعارات لحظية.', 'OTP auth, customer and staff panels, real-time notifications.')],
     flows=[(('رحلة الـlead', 'Lead journey'), [('وصول البيانات', 'Lead arrives'), ('فحص الجودة', 'Quality checks'), ('توزيع بالتناوب', 'Round-robin'), ('خصم الرصيد وإشعار', 'Charge and notify')])],
     shots=[('leads-admin.png', ('العملاء المحتملون في لوحة الإدارة، ببيانات وهمية', 'Leads in the admin, fictional data')), ('leads-prices.png', ('الأسعار حسب الدولة والمجال', 'Prices per country and field')), ('leads-swagger.png', ('توثيق الواجهة (Swagger)', 'API docs (Swagger)'))])
 
 add('food-delivery', ('نظام توصيل الطعام', 'Food delivery system'), ('مطاعم وعملاء وتوصيل. دوري: مهندس Backend.', 'Restaurants, customers and deliveries. My role: backend engineer.'), note=CLIENT_SHOTS,
+    problem=('مطاعم بفروع متعددة وعملاء وسائقون، وكل طلب يمر بالدفع والمطعم والتوصيل.', 'Restaurants with several branches, customers and drivers, with each order passing through payment, kitchen and delivery.'),
+    decisions=[('الفرع الجديد يرث وجبات المطعم وأوقات دوامه داخل معاملة واحدة لكل منها.', 'A new branch inherits the restaurant meals and working hours, each inside a transaction.'), ('ترتيب الفروع يُخلط ويُخزَّن في Redis لمدة 24 ساعة.', 'The branch order is shuffled and cached in Redis for 24 hours.'), ('الإشعارات تُرسل بعد نجاح الحفظ (on_commit).', 'Notifications are sent after the commit (on_commit).')],
     built=[('قوائم وطلبات ومحافظ ودفع.', 'Menus, orders, wallets and payments.'), ('مصادقة OTP ومحادثات وإشعارات لحظية.', 'OTP auth, real-time chat and notifications.'),
            ('أضفت لاحقاً من عندي مراقبة بـ Prometheus و Alertmanager و Jaeger وتنبيهات Slack.', 'Later added, on my own, Prometheus, Alertmanager, Jaeger and Slack alerts.')],
     flows=[(('الطلب', 'Order'), [('العميل يطلب', 'Customer orders'), ('الدفع', 'Payment'), ('المطعم', 'Restaurant'), ('التوصيل', 'Delivery')])],
@@ -94,7 +101,7 @@ add('azkar', ('تطبيق الأذكار', 'Azkar app'), ('أذكار وأورا
     bugs=[('ملف تالف قد يمنع التطبيق من الإقلاع.', 'A damaged file could stop startup.', 'حفظ ذري واسترجاع من التلف.', 'Atomic saves and recovery.'),
           ('شاشة البداية لا تُرسم حتى ينتهي التحميل.', 'The splash could not paint until loading finished.', 'التحميل في خيط خلفي.', 'Load in a background thread.'),
           ('سهما التالي والسابق معكوسان.', 'Next and previous arrows were swapped.', 'تصحيحهما لاتجاه RTL.', 'Fixed for right-to-left.')],
-    shots=[('azkar-home.png', ('الرئيسية', 'Home')), ('azkar-tasbih.png', ('المسبحة', 'Tasbih counter')), ('azkar-city-picker.png', ('اختيار المدينة', 'City picker')), ('azkar-sections.png', ('الأحزاب والوظائف', 'Litanies section')), ('azkar-favorites.png', ('المفضلة', 'Favorites'))],
+    shots=[('azkar-home.png', ('الرئيسية', 'Home')), ('azkar-tasbih.png', ('المسبحة', 'Tasbih counter')), ('azkar-city-picker.png', ('اختيار المدينة', 'City picker')), ('azkar-sections.png', ('الأحزاب والوظائف', 'Litanies section')), ('azkar-favorites.png', ('المفضلة', 'Favorites')), ('svc/20.jpg', ('التطبيق: الرئيسية والمسبحة', 'Home and tasbih')), ('svc/22.jpg', ('الموقع ومواقيت الصلاة', 'Location and prayer times')), ('svc/23.jpg', ('التخصيص', 'Customization'))],
     links=[('https://github.com/Motasem20007204978/azkar-ghommaryya', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('quran-center', ('نظام حضور وتقييم مركز القرآن', 'Quran center attendance and evaluation'), ('تطبيق أندرويد يعمل دون إنترنت للمعلمين والإدارة وأولياء الأمور.', 'An offline-first Android app for teachers, admins and parents.'),
@@ -104,20 +111,25 @@ add('quran-center', ('نظام حضور وتقييم مركز القرآن', 'Qu
     bugs=[('مزامنة فاشلة تظهر ناجحة ولا تُجلب الصفوف مجدداً.', 'A failed sync looked successful and rows were never refetched.', 'لا يتقدم وقت المزامنة إلا بنجاح السحبين.', 'Advance the sync time only when both pulls succeed.'),
           ('شاشة بيضاء عند الإقلاع.', 'White screen at startup.', 'العودة إلى إعادة بناء الصفحة.', 'Rebuild the page again.'),
           ('رابط التحديث لا يفتح.', 'The update link did not open.', 'استدعاء الواجهة غير المتزامنة وانتظارها.', 'Call and await the async API.')],
-    shots=[('quran-login.png', ('الدخول (بيانات تجريبية)', 'Login (sample data)')), ('quran-admin.png', ('الإدارة', 'Admin')), ('quran-teacher.png', ('المعلم', 'Teacher'))])
+    shots=[('quran-login.png', ('الدخول (بيانات تجريبية)', 'Login (sample data)')), ('quran-admin.png', ('الإدارة', 'Admin')), ('quran-teacher.png', ('المعلم', 'Teacher')), ('svc/21.jpg', ('الأدوار الثلاثة، ببيانات تجريبية', 'The roles, with sample data'))])
 
 add('rawdat', ('روضة المتون', 'Rawdat Al-Mutoon'), ('تطبيق Flutter للمتون العلمية، قيد التطوير ولم يُنشر. أبنيه بتوجيه أدوات الذكاء الاصطناعي ومراجعة مخرجاتها.', 'A Flutter app for classical texts, in development and not released. Built by directing AI coding tools and reviewing their output.'),
     problem=('الطالب يحتاج النص دون إنترنت، والنص الديني يجب ألا يصل دون مراجعة.', 'Students need the texts offline, and a religious text must not arrive unreviewed.'),
+    bugs=[('قبل الإصدار: أي دفع إلى main يغيّر النصوص كان سينشرها على كل الهواتف.', 'Before release: any push to main that changed the texts would have published them to every phone.', 'النشر صار تشغيلاً يدوياً بعد المراجعة.', 'Publishing is now a manual run, after review.')],
     built=[('النصوص داخل التطبيق والصوت يُنزَّل.', 'Texts are bundled and audio is downloaded.'), ('تحديث موقّع بـ Ed25519 و SHA-256، مبني ومختبر ولم يُفعَّل بعد.', 'Ed25519 and SHA-256 signed updates, built and tested, not yet enabled.'), ('النشر يدوي بعد المراجعة.', 'Publishing is manual, after review.')],
     flows=[(('تحديث النصوص', 'Text updates'), [('مراجعة', 'Review'), ('نشر يدوي', 'Manual publish'), ('توقيع', 'Sign'), ('تحقق في التطبيق', 'Verify in app')])],
     shots=[('rawdat-concept.png', ('تصميم مبدئي بنصوص تجريبية، وليس لقطة من التطبيق.', 'Concept design with placeholder text, not a screenshot.'))])
 
 add('notes', ('تطبيق ملاحظات بـ Flutter', 'Flutter notes app'), ('من مقرر Flutter الجامعي (2022).', 'From a university Flutter course (2022).'),
+    problem=('مقرر جامعي: تطبيق يحفظ الملاحظات على الجهاز دون سيرفر.', 'A university course: an app that keeps notes on the device with no server.'),
+    flows=[(('الملاحظة', 'Note'), [('القائمة', 'List'), ('التحرير', 'Editor'), ('SQLite', 'SQLite')])],
     built=[('ملاحظة بعنوان ومحتوى ولون.', 'Notes with title, body and colour.'), ('تخزين محلي بـ SQLite.', 'Local SQLite storage.')],
     shots=[('notes-list.png', ('القائمة', 'List')), ('notes-edit.png', ('التحرير', 'Editor'))],
     links=[('https://github.com/Motasem20007204978/note_taking_app_with_flutter', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('social-api', ('واجهة منصة التواصل الاجتماعي', 'Social media platform API'), ('منشورات ودردشة لحظية وإشعارات.', 'Posts, real-time chat and notifications.'),
+    problem=('شبكة اجتماعية صغيرة تحتاج إشعارات ومحادثة لحظية دون أن ينتظر الطلب المهام البطيئة.', 'A small social network needs live notifications and chat without requests waiting on slow jobs.'),
+    decisions=[('مهام البريد والإشعارات تبدأ بعد نجاح الحفظ (on_commit).', 'Email and notification tasks start after the commit (on_commit).'), ('قيد فريد يمنع تكرار المتابعة أو الحظر.', 'A unique constraint prevents duplicate follows and blocks.'), ('الحسابات غير المفعّلة تُحذف بمهمة يومية.', 'Accounts never activated are deleted by a daily task.')],
     built=[('مصادقة JWT و OAuth.', 'JWT and OAuth authentication.'), ('تخزين مؤقت بـ Redis ومهام Celery.', 'Redis caching and Celery tasks.'), ('WebSockets عبر Django Channels.', 'WebSockets with Django Channels.')],
     flows=[(('الطلب', 'Request'), [('العميل', 'Client'), ('Nginx', 'Nginx'), ('Gunicorn و Django', 'Gunicorn and Django'), ('PostgreSQL و Redis', 'PostgreSQL and Redis'), ('Celery', 'Celery')])],
     shots=[('social-locust-charts.png', ('اختبار تحمّل محلي ببيانات تجريبية: 30 مستخدماً متزامناً، 5210 طلبات دون أخطاء.', 'Local load test on demo data: 30 concurrent users, 5,210 requests, no failures.')),
@@ -128,14 +140,19 @@ add('social-api', ('واجهة منصة التواصل الاجتماعي', 'Soc
            ('social-api-swagger.png', ('صفحة Swagger', 'Swagger page'))], links=[('https://github.com/Motasem20007204978/Social_Media_API', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('drugstore', ('نظام إدارة صيدلية', 'Drug store management system'), ('مشروع التخرج 2024.', 'Graduation project, 2024.'),
+    problem=('إدارة مخزون أدوية وطلبات صيدليات دون بيع كمية غير موجودة.', 'Manage drug stock and pharmacy orders without selling stock that does not exist.'),
+    flows=[(('الطلب', 'Order'), [('العميل يطلب', 'Customer orders'), ('فحص المخزون', 'Stock check'), ('إشعار المدير', 'Staff notified'), ('الاعتماد', 'Approval')])],
+    decisions=[('كل سطر في الطلب يُفحص مقابل المخزون، ويُعاد المخزون عند حذفه.', 'Each order line is checked against stock, and stock is restored if the line is deleted.'), ('حذف ناعم للأدوية حتى يبقى سجل الطلبات سليماً.', 'Drugs are soft-deleted so order history stays intact.'), ('الطلب المكتمل لا يُعدَّل.', 'A completed order cannot be changed.')],
     built=[('مخزون الأدوية والطلبات والمستخدمون.', 'Drug inventory, orders and users.'), ('صلاحيات للمدير والصيدلية.', 'Admin and pharmacy roles.'), ('إشعارات WebSocket و Swagger.', 'WebSocket notifications and Swagger.')],
     shots=[('drugstore-swagger.png', ('صفحة Swagger من تشغيل محلي', 'Swagger page from a local run')), ('drugstore-admin.png', ('تعديل دواء في لوحة الإدارة، ببيانات تجريبية', 'Editing a drug in the admin, demo data')),
-           ('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
+           ('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram')), ('svc/02.jpg', ('مخطط قاعدة البيانات', 'Database diagram')), ('svc/16.jpg', ('دورة الطلب', 'Order flow')), ('svc/17.jpg', ('الصلاحيات', 'Permissions'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('scraping', ('مشاريع جمع البيانات', 'Data scraping projects'), ('استخراج وتنظيف وتخزين البيانات.', 'Extracting, cleaning and storing data.'),
+    problem=('جمع عدد كبير من السجلات من مواقع وواجهات عامة في وقت معقول وبملف نظيف.', 'Collect many records from public sites and APIs in reasonable time, into a clean file.'),
+    decisions=[('تنزيل الصفحات بعمليات متوازية.', 'Pages are fetched with parallel processes.'), ('تنظيف النصوص بالتعابير النمطية قبل الحفظ.', 'Text is cleaned with regular expressions before saving.'), ('معالجة الأخطاء وتسجيلها حتى يكمل التشغيل.', 'Errors are handled and logged so a run can finish.')],
     built=[('أكثر من 100,000 سجل من واجهات عامة.', 'Over 100,000 records from public APIs.'), ('multiprocessing قلّصت الزمن أكثر من 60%.', 'Multiprocessing cut run time by over 60%.'), ('استخراج وصفات وصور وتحويلها إلى PDF.', 'Recipe extraction, and images converted to PDF.')],
     flows=[(('خط العمل', 'Pipeline'), [('المواقع وواجهات API', 'Sites and APIs'), ('عمال متوازيون', 'Parallel workers'), ('تنظيف', 'Cleaning'), ('SQLite و JSON', 'SQLite and JSON')])],
-    shots=[('scraping-output.jpg', ('عيّنة من البيانات', 'Sample output')), ('scraping-shops-illustrative.png', ('صورة توضيحية بصفوف مختلقة حسب مخطط السكربت', 'Illustrative: invented rows following the scraper schema')), ('scraping-games-illustrative.png', ('صورة توضيحية: حقول متطلبات الألعاب', 'Illustrative: game requirement fields'))])
+    shots=[('scraping-output.jpg', ('عيّنة من البيانات', 'Sample output')), ('scraping-shops-illustrative.png', ('صورة توضيحية بصفوف مختلقة حسب مخطط السكربت', 'Illustrative: invented rows following the scraper schema')), ('scraping-games-illustrative.png', ('صورة توضيحية: حقول متطلبات الألعاب', 'Illustrative: game requirement fields')), ('svc/30.jpg', ('نتيجة من أحد السكربتات', 'Output of one script')), ('svc/31.jpg', ('من بيانات خام إلى جدول', 'From raw data to a table')), ('svc/32.jpg', ('من الكود', 'From the code'))])
 
 STYLE = '''<style>.pj{max-width:900px;margin:0 auto;padding:32px 0 48px}.pj h2{font-size:24px;margin:36px 0 12px}.pj p,.pj li{color:#b6c7bd}
 .steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 18px}.step{background:#12201a;border:1px solid #2a4538;border-radius:12px;padding:10px 16px;font-size:15px}
@@ -163,8 +180,10 @@ def page(slug, d, i, shell):
         if 'images' in d: b.append('<div class="wide">' + ''.join(fig(*x) for x in d['images']) + '</div>')
     if 'bugs' in d:
         b.append(f'<h2>{t(T["bugs"])}</h2>' + ''.join(f'<div class="card bug"><b>{html.escape((a, e)[i])}</b><span>{t(T["fix"])}: {html.escape((f, g)[i])}</span></div>' for a, e, f, g in d['bugs']))
+    if 'decisions' in d:
+        b.append(f'<h2>{("قرارات في الكود", "Decisions in the code")[i]}</h2><ul>' + ''.join(f'<li>{t(x)}</li>' for x in d['decisions']) + '</ul>')
     if 'shots' in d:
-        wide = any(f.startswith(('alghommaria', 'social', 'drugstore', 'scraping', 'rawdat', 'dawak', 'chmala', 'techcare', 'food', 'leads')) for f, _ in d['shots'])
+        wide = any(f.startswith(('alghommaria', 'social', 'drugstore', 'scraping', 'rawdat', 'dawak', 'chmala', 'techcare', 'food', 'leads', 'svc/')) for f, _ in d['shots'])
         b.append(f'<h2>{t(T["shots"])}</h2><div class="{"wide" if wide else "shots"}">' + ''.join(fig(*x) for x in d['shots']) + '</div>')
     b.append('</main>')
     url = f'{SITE}/{"" if i == 0 else "en/"}projects/{slug}.html'
