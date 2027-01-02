@@ -11,6 +11,8 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    ('<img class="zoom" src="assets/img/svc/25.jpg"', '<img class="zoom" src="assets/img/service-bot-en.png"'),
+    ('<img class="zoom" src="assets/img/svc/05.jpg"', '<img class="zoom" src="assets/img/service-deploy-en.png"'),
     ('service-bot-ar.png', 'service-bot-en.png'),
     ('alt="رسم توضيحي لبوت بأزرار"', 'alt="Illustration of a button bot"'),
     ('service-mcp-ar.png', 'service-mcp-en.png'),

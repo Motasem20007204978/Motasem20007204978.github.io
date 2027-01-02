@@ -39,7 +39,7 @@ add('alghommaria', ('منصة المدرسة الغمارية', 'Algommaryya Sch
            ('alghommaria-admin-dashboard.png', ('لوحة إدارة المحتوى', 'Content admin dashboard')),
            ('school-api-swagger.png', ('توثيق واجهة REST', 'REST API documentation')),
            ('alghommaria-load-test.png', ('اختبار تحمّل على نسخة محلية: 100 زائر متزامن، p95 يساوي 91 ms.', 'Load test on a local copy: 100 simultaneous visitors, 91 ms p95.')),
-           ('alghommaria-album-query.png', ('استعلام الألبومات قبل وبعد، على بيانات مولّدة.', 'Album query before and after, on generated data.'))],
+           ('alghommaria-album-query.png', ('استعلام الألبومات قبل وبعد، على بيانات مولّدة.', 'Album query before and after, on generated data.')), ('svc/06.jpg', ('صفحة عرض: المنصة الحية', 'Showcase: the live platform')), ('svc/01.jpg', ('توثيق الواجهة (Swagger)', 'API docs (Swagger)')), ('svc/11.jpg', ('لوحة إدارة المحتوى', 'Content dashboard')), ('svc/12.jpg', ('البحث العربي', 'Arabic search')), ('svc/13.jpg', ('على الجوال', 'On mobile')), ('svc/07.jpg', ('إعداد Docker Compose', 'Docker Compose setup')), ('svc/25.jpg', ('بوت تيليجرام لرفع الصور (محاكاة)', 'Telegram photo bot (simulation)')), ('svc/26.jpg', ('مراجعة الصور قبل النشر (محاكاة)', 'Photo review before publishing (simulation)')), ('svc/27.jpg', ('ربط الحساب (محاكاة)', 'Account linking (simulation)')), ('svc/28.jpg', ('البحث داخل البوت (محاكاة)', 'Search inside the bot (simulation)'))],
     links=[('https://alghommaria.org/', ('الموقع الحي', 'Live site'))])
 
 add('dawak', ('منصة دواك', 'Dawak platform'),
@@ -94,7 +94,7 @@ add('azkar', ('تطبيق الأذكار', 'Azkar app'), ('أذكار وأورا
     bugs=[('ملف تالف قد يمنع التطبيق من الإقلاع.', 'A damaged file could stop startup.', 'حفظ ذري واسترجاع من التلف.', 'Atomic saves and recovery.'),
           ('شاشة البداية لا تُرسم حتى ينتهي التحميل.', 'The splash could not paint until loading finished.', 'التحميل في خيط خلفي.', 'Load in a background thread.'),
           ('سهما التالي والسابق معكوسان.', 'Next and previous arrows were swapped.', 'تصحيحهما لاتجاه RTL.', 'Fixed for right-to-left.')],
-    shots=[('azkar-home.png', ('الرئيسية', 'Home')), ('azkar-tasbih.png', ('المسبحة', 'Tasbih counter')), ('azkar-city-picker.png', ('اختيار المدينة', 'City picker')), ('azkar-sections.png', ('الأحزاب والوظائف', 'Litanies section')), ('azkar-favorites.png', ('المفضلة', 'Favorites'))],
+    shots=[('azkar-home.png', ('الرئيسية', 'Home')), ('azkar-tasbih.png', ('المسبحة', 'Tasbih counter')), ('azkar-city-picker.png', ('اختيار المدينة', 'City picker')), ('azkar-sections.png', ('الأحزاب والوظائف', 'Litanies section')), ('azkar-favorites.png', ('المفضلة', 'Favorites')), ('svc/20.jpg', ('التطبيق: الرئيسية والمسبحة', 'Home and tasbih')), ('svc/22.jpg', ('الموقع ومواقيت الصلاة', 'Location and prayer times')), ('svc/23.jpg', ('التخصيص', 'Customization'))],
     links=[('https://github.com/Motasem20007204978/azkar-ghommaryya', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('quran-center', ('نظام حضور وتقييم مركز القرآن', 'Quran center attendance and evaluation'), ('تطبيق أندرويد يعمل دون إنترنت للمعلمين والإدارة وأولياء الأمور.', 'An offline-first Android app for teachers, admins and parents.'),
@@ -104,7 +104,7 @@ add('quran-center', ('نظام حضور وتقييم مركز القرآن', 'Qu
     bugs=[('مزامنة فاشلة تظهر ناجحة ولا تُجلب الصفوف مجدداً.', 'A failed sync looked successful and rows were never refetched.', 'لا يتقدم وقت المزامنة إلا بنجاح السحبين.', 'Advance the sync time only when both pulls succeed.'),
           ('شاشة بيضاء عند الإقلاع.', 'White screen at startup.', 'العودة إلى إعادة بناء الصفحة.', 'Rebuild the page again.'),
           ('رابط التحديث لا يفتح.', 'The update link did not open.', 'استدعاء الواجهة غير المتزامنة وانتظارها.', 'Call and await the async API.')],
-    shots=[('quran-login.png', ('الدخول (بيانات تجريبية)', 'Login (sample data)')), ('quran-admin.png', ('الإدارة', 'Admin')), ('quran-teacher.png', ('المعلم', 'Teacher'))])
+    shots=[('quran-login.png', ('الدخول (بيانات تجريبية)', 'Login (sample data)')), ('quran-admin.png', ('الإدارة', 'Admin')), ('quran-teacher.png', ('المعلم', 'Teacher')), ('svc/21.jpg', ('الأدوار الثلاثة، ببيانات تجريبية', 'The roles, with sample data'))])
 
 add('rawdat', ('روضة المتون', 'Rawdat Al-Mutoon'), ('تطبيق Flutter للمتون العلمية، قيد التطوير ولم يُنشر. أبنيه بتوجيه أدوات الذكاء الاصطناعي ومراجعة مخرجاتها.', 'A Flutter app for classical texts, in development and not released. Built by directing AI coding tools and reviewing their output.'),
     problem=('الطالب يحتاج النص دون إنترنت، والنص الديني يجب ألا يصل دون مراجعة.', 'Students need the texts offline, and a religious text must not arrive unreviewed.'),
@@ -130,12 +130,12 @@ add('social-api', ('واجهة منصة التواصل الاجتماعي', 'Soc
 add('drugstore', ('نظام إدارة صيدلية', 'Drug store management system'), ('مشروع التخرج 2024.', 'Graduation project, 2024.'),
     built=[('مخزون الأدوية والطلبات والمستخدمون.', 'Drug inventory, orders and users.'), ('صلاحيات للمدير والصيدلية.', 'Admin and pharmacy roles.'), ('إشعارات WebSocket و Swagger.', 'WebSocket notifications and Swagger.')],
     shots=[('drugstore-swagger.png', ('صفحة Swagger من تشغيل محلي', 'Swagger page from a local run')), ('drugstore-admin.png', ('تعديل دواء في لوحة الإدارة، ببيانات تجريبية', 'Editing a drug in the admin, demo data')),
-           ('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
+           ('drugstore-er.png', ('مخطط قاعدة البيانات', 'Database diagram')), ('svc/02.jpg', ('مخطط قاعدة البيانات', 'Database diagram')), ('svc/16.jpg', ('دورة الطلب', 'Order flow')), ('svc/17.jpg', ('الصلاحيات', 'Permissions'))], links=[('https://github.com/Motasem20007204978/Drug_Store_MS_Project', ('الكود على GitHub', 'Code on GitHub'))])
 
 add('scraping', ('مشاريع جمع البيانات', 'Data scraping projects'), ('استخراج وتنظيف وتخزين البيانات.', 'Extracting, cleaning and storing data.'),
     built=[('أكثر من 100,000 سجل من واجهات عامة.', 'Over 100,000 records from public APIs.'), ('multiprocessing قلّصت الزمن أكثر من 60%.', 'Multiprocessing cut run time by over 60%.'), ('استخراج وصفات وصور وتحويلها إلى PDF.', 'Recipe extraction, and images converted to PDF.')],
     flows=[(('خط العمل', 'Pipeline'), [('المواقع وواجهات API', 'Sites and APIs'), ('عمال متوازيون', 'Parallel workers'), ('تنظيف', 'Cleaning'), ('SQLite و JSON', 'SQLite and JSON')])],
-    shots=[('scraping-output.jpg', ('عيّنة من البيانات', 'Sample output')), ('scraping-shops-illustrative.png', ('صورة توضيحية بصفوف مختلقة حسب مخطط السكربت', 'Illustrative: invented rows following the scraper schema')), ('scraping-games-illustrative.png', ('صورة توضيحية: حقول متطلبات الألعاب', 'Illustrative: game requirement fields'))])
+    shots=[('scraping-output.jpg', ('عيّنة من البيانات', 'Sample output')), ('scraping-shops-illustrative.png', ('صورة توضيحية بصفوف مختلقة حسب مخطط السكربت', 'Illustrative: invented rows following the scraper schema')), ('scraping-games-illustrative.png', ('صورة توضيحية: حقول متطلبات الألعاب', 'Illustrative: game requirement fields')), ('svc/30.jpg', ('نتيجة من أحد السكربتات', 'Output of one script')), ('svc/31.jpg', ('من بيانات خام إلى جدول', 'From raw data to a table')), ('svc/32.jpg', ('من الكود', 'From the code'))])
 
 STYLE = '''<style>.pj{max-width:900px;margin:0 auto;padding:32px 0 48px}.pj h2{font-size:24px;margin:36px 0 12px}.pj p,.pj li{color:#b6c7bd}
 .steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 18px}.step{background:#12201a;border:1px solid #2a4538;border-radius:12px;padding:10px 16px;font-size:15px}
@@ -164,7 +164,7 @@ def page(slug, d, i, shell):
     if 'bugs' in d:
         b.append(f'<h2>{t(T["bugs"])}</h2>' + ''.join(f'<div class="card bug"><b>{html.escape((a, e)[i])}</b><span>{t(T["fix"])}: {html.escape((f, g)[i])}</span></div>' for a, e, f, g in d['bugs']))
     if 'shots' in d:
-        wide = any(f.startswith(('alghommaria', 'social', 'drugstore', 'scraping', 'rawdat', 'dawak', 'chmala', 'techcare', 'food', 'leads')) for f, _ in d['shots'])
+        wide = any(f.startswith(('alghommaria', 'social', 'drugstore', 'scraping', 'rawdat', 'dawak', 'chmala', 'techcare', 'food', 'leads', 'svc/')) for f, _ in d['shots'])
         b.append(f'<h2>{t(T["shots"])}</h2><div class="{"wide" if wide else "shots"}">' + ''.join(fig(*x) for x in d['shots']) + '</div>')
     b.append('</main>')
     url = f'{SITE}/{"" if i == 0 else "en/"}projects/{slug}.html'
