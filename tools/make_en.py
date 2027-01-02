@@ -11,6 +11,13 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    ('صفحة Swagger لواجهة منصة التواصل', 'Swagger page of the social platform API'),
+    ('مخطط قاعدة بيانات نظام الصيدلية', 'Database diagram of the pharmacy system'),
+    ('عيّنة من البيانات المستخرجة في جدول', 'Sample of the extracted data in a table'),
+    ('بحث دواك عن الأدوية', 'Dawak medicine search'),
+    ('شاشة اختيار اللغة في Chmala', 'Chmala language screen'),
+    ('الصفحة الرئيسية لـ TechCare', 'TechCare home page'),
+    ('وتنبيه داخل التطبيق بالإصدارات الجديدة', 'and an in-app notice for new versions'),
     ('الصفحة الرئيسية، من نسخة محلية. صورة الأقصى: Godot13، ويكيميديا كومنز، CC BY-SA 4.0.', 'Homepage, from a local copy. Al-Aqsa photo: Godot13, Wikimedia Commons, CC BY-SA 4.0.'),
     ('الصفحة الرئيسية لمنصة المدرسة الغمارية', 'Homepage of the Algommaryya School platform'),
     ('رسم يقارن زمن استعلام الألبومات قبل التحسين وبعده', 'Chart of the album query time before and after the fix'),
