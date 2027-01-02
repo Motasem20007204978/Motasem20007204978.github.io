@@ -11,6 +11,10 @@ SITE = 'https://motasem20007204978.github.io'
 PAGES = ['index', 'projects', 'services', 'about', 'contact']
 N = 'معتصم المبيّض'
 EXTRA = [
+    ('الصفحة الرئيسية، من نسخة محلية. صورة الأقصى: Godot13، ويكيميديا كومنز، CC BY-SA 4.0.', 'Homepage, from a local copy. Al-Aqsa photo: Godot13, Wikimedia Commons, CC BY-SA 4.0.'),
+    ('الصفحة الرئيسية لمنصة المدرسة الغمارية', 'Homepage of the Algommaryya School platform'),
+    ('رسم يقارن زمن استعلام الألبومات قبل التحسين وبعده', 'Chart of the album query time before and after the fix'),
+    ('استعلام الألبومات من 130 ms إلى أقل من 1 ms، على بيانات مولّدة محليًا.', 'Album query cut from 130 ms to under 1 ms, on locally generated data.'),
     (">بعيد</a>", ">Baaeed</a>"),
     ("اختبار تحمّل بـ Locust و Claude Code على نسخة محلية بنواتين وبيانات مولّدة: 100 زائر متزامن، p95 يساوي 91 ms، بدون أخطاء.",
      "Load-tested a local 2-core copy on generated data with Locust and Claude Code: 100 simultaneous visitors at a 91 ms p95 with no errors."),
